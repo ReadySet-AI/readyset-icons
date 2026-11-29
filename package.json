@@ -1,0 +1,10 @@
+{
+  "name": "readyset-icons",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ReadySet.AI SVG icon library",
+  "packageManager": "pnpm@11.1.2",
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
