@@ -1,0 +1,17 @@
+import type { IconProps } from "../../types.js";
+export function Upload04Icon({
+  size = 24,
+  color = "currentColor",
+  strokeWidth,
+  title,
+  className,
+  ...props
+}: IconProps) {
+  const ariaProps = title ? {
+    role: "img" as const,
+    "aria-label": title
+  } : {
+    "aria-hidden": true as const
+  };
+  return <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" width={size} height={size} color={color} className={className} strokeWidth={strokeWidth} {...ariaProps} {...props}><path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="m8 12 4-4 4 4m-4-4v9.2c0 1.39 0 2.086.55 2.865.366.517 1.42 1.155 2.047 1.24.945.128 1.304-.059 2.022-.433A10 10 0 0 0 22 12c0-5.523-4.477-10-10-10S2 6.477 2 12a10 10 0 0 0 5 8.662" /></svg>;
+}
