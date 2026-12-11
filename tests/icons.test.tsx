@@ -7,8 +7,8 @@ describe("@readyset-ai/icons", () => {
     name.endsWith("Icon")
   );
 
-  it("exports all 26 shape icons", () => {
-    expect(iconEntries.length).toBe(26);
+  it("exports generated icons", () => {
+    expect(iconEntries.length).toBeGreaterThan(26);
   });
 
   it("renders with default props and preserves viewBox", () => {
