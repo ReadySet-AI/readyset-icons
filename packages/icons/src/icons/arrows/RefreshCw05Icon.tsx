@@ -1,0 +1,17 @@
+import type { IconProps } from "../../types.js";
+export function RefreshCw05Icon({
+  size = 24,
+  color = "currentColor",
+  strokeWidth,
+  title,
+  className,
+  ...props
+}: IconProps) {
+  const ariaProps = title ? {
+    role: "img" as const,
+    "aria-label": title
+  } : {
+    "aria-hidden": true as const
+  };
+  return <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" width={size} height={size} color={color} className={className} strokeWidth={strokeWidth} {...ariaProps} {...props}><path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20.453 12.893A8.5 8.5 0 0 1 4.638 16.25l-.25-.433m-.842-4.71A8.5 8.5 0 0 1 19.361 7.75l.25.432M3.493 18.066l.732-2.732 2.732.732m10.085-8.132 2.732.732.732-2.732" /></svg>;
+}
