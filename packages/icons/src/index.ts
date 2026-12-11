@@ -1,4 +1,5 @@
 export type { IconProps } from "./types.js";
+export * from "./icons/alerts-and-feedback/index.js";
 export * from "./icons/arrows/index.js";
 export * from "./icons/development/index.js";
 export * from "./icons/finance-and-ecommerce/index.js";
