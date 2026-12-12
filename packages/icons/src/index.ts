@@ -11,6 +11,7 @@ export * from "./icons/images/index.js";
 export * from "./icons/layout/index.js";
 export * from "./icons/maps-and-travel/index.js";
 export * from "./icons/media-and-devices/index.js";
+export * from "./icons/security/index.js";
 export * from "./icons/shapes/index.js";
 export * from "./icons/time/index.js";
 export * from "./icons/users/index.js";
