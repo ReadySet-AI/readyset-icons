@@ -10,3 +10,4 @@ export * from "./icons/layout/index.js";
 export * from "./icons/maps-and-travel/index.js";
 export * from "./icons/shapes/index.js";
 export * from "./icons/users/index.js";
+export * from "./icons/weather/index.js";
