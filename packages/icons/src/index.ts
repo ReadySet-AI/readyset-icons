@@ -4,6 +4,7 @@ export * from "./icons/arrows/index.js";
 export * from "./icons/charts/index.js";
 export * from "./icons/communication/index.js";
 export * from "./icons/development/index.js";
+export * from "./icons/editor/index.js";
 export * from "./icons/files/index.js";
 export * from "./icons/finance-and-ecommerce/index.js";
 export * from "./icons/general/index.js";
