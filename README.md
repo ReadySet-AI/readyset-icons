@@ -1,86 +1,170 @@
 # ReadySet.AI Icons
 
-Official SVG icon library for the ReadySet.AI ecosystem.
+A reusable React and TypeScript SVG icon library for the ReadySet.AI ecosystem.
 
 ## Overview
 
-ReadySet.AI Icons is a reusable React and TypeScript
-icon library based on original SVG assets exported
-from Figma.
+ReadySet.AI Icons provides reusable React components generated from SVG assets.
 
-## Goals
+The repository includes:
 
-- Preserve original icon geometry.
-- Provide reusable React components.
-- Support customizable size and color.
-- Support configurable stroke width where applicable.
-- Support light and dark themes.
-- Support CSS and Tailwind CSS.
-- Automate icon component generation.
-- Provide an interactive icon catalog.
-- Support independent package versioning.
+- A React and TypeScript icon package.
+- An interactive icon explorer.
+- Automated SVG-to-React component generation.
+- Icon validation and tests.
+
+## Features
+
+- 1,173 SVG icon assets.
+- 19 icon categories.
+- Reusable React components.
+- Customizable icon size and color.
+- Configurable stroke width where supported by the original SVG.
+- TypeScript declarations.
+- Interactive icon catalog.
+- Search, category filtering and sorting.
+- Pagination.
+- Icon preview and code copying.
 
 ## Technology Stack
 
-- React
+- React 19
 - TypeScript
-- SVG
+- Next.js
+- Tailwind CSS 4
 - SVGR
 - SVGO
-- Next.js
-- Tailwind CSS
 - pnpm Workspaces
 - Vitest
 - GitHub Actions
-- GitHub Packages
 
 ## Repository Structure
 
-- apps/catalog - Interactive Next.js icon catalog.
-- packages/icons - React icon library.
-- assets/svg - Original SVG assets from Figma.
-- scripts - Icon generation and validation scripts.
-- tests - Automated tests.
-- docs - Project documentation.
+```text
+readyset-icons/
+├── apps/
+│   └── catalog/          # Interactive Next.js catalog
+├── assets/
+│   └── svg/              # Original SVG assets
+├── docs/                 # Project documentation
+├── packages/
+│   └── icons/            # React icon library
+├── scripts/              # Icon generation scripts
+├── tests/                # Automated tests
+├── CONTRIBUTING.md
+└── README.md
+```
 
-## Architecture
+## Getting Started
 
-Figma SVG assets are the source of truth.
+### Requirements
 
-React components are generated automatically from
-the original SVG files.
+- Node.js >= 24
+- pnpm 11.1.2
 
-Generated components must not be edited manually.
+### Installation
 
-The icon package must remain independent of Next.js.
+```bash
+git clone <repository-url>
+cd readyset-icons
+pnpm install
+```
 
-## Planned Package
+### Start the catalog
 
-@readyset-ai/icons
+```bash
+pnpm dev
+```
 
-## Planned Usage
+The catalog runs locally using Next.js.
 
-    import { User01Icon } from "@readyset-ai/icons";
+### Build the project
 
-    <User01Icon size={24} color="#2563eb" />
+```bash
+pnpm build
+```
 
-    <User01Icon className="size-6 text-blue-500" />
+This command:
 
-## Icon Categories
+1. Generates React icon components.
+2. Builds the icon package.
+3. Builds the catalog.
 
-- Users - In preparation.
+### Run tests
 
-Additional categories will be introduced gradually.
+```bash
+pnpm test
+```
+
+### Run type checks
+
+```bash
+pnpm typecheck
+```
+
+## Icon Package
+
+Package name:
+
+`@readyset-ai/icons`
+
+Example usage:
+
+```tsx
+import { User01Icon } from "@readyset-ai/icons";
+
+export default function Example() {
+  return <User01Icon size={24} color="#2563eb" />;
+}
+```
+
+Icons also support CSS classes:
+
+```tsx
+<User01Icon className="size-6 text-blue-500" />
+```
+
+The package is not published yet.
+
+## Icon Explorer
+
+The interactive catalog allows developers and designers to:
+
+- Browse icons by category.
+- Search icons by component name.
+- Sort icons alphabetically.
+- Preview icons with custom size and color.
+- Inspect component details.
+- Copy import statements and JSX examples.
+
+Keyboard shortcut:
+
+- `Ctrl + K` on Windows/Linux.
+- `Cmd + K` on macOS.
+
+## Documentation
+
+See the [documentation index](docs/README.md).
+
+- [Icon Explorer](docs/icon-explorer.md)
+- [Development Guide](docs/development.md)
+- [Icon Sources and Licensing](docs/icon-sources.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
 
 ## Project Status
 
 Early development.
 
-The package is not published yet.
+The icon package builds locally and the catalog is under active development.
 
-## License
+The npm package has not been published.
 
-Original icon licensing and redistribution rights
-must be verified before distribution.
+## Licensing
 
-This repository is private.
+The original SVG assets may originate from multiple sources.
+
+Their licensing and redistribution rights have not yet been fully verified.
+
+Do not publish or redistribute the icon package until the applicable licenses and permissions have been reviewed.
+
+See [Icon Sources and Licensing](docs/icon-sources.md).
