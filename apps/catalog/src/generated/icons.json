@@ -1,0 +1,5966 @@
+{
+  "categories": [
+    {
+      "id": "alerts-and-feedback",
+      "label": "Alerts & Feedback",
+      "count": 26
+    },
+    {
+      "id": "arrows",
+      "label": "Arrows",
+      "count": 92
+    },
+    {
+      "id": "charts",
+      "label": "Charts",
+      "count": 51
+    },
+    {
+      "id": "communication",
+      "label": "Communication",
+      "count": 58
+    },
+    {
+      "id": "development",
+      "label": "Development",
+      "count": 57
+    },
+    {
+      "id": "editor",
+      "label": "Editor",
+      "count": 104
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "count": 31
+    },
+    {
+      "id": "files",
+      "label": "Files",
+      "count": 57
+    },
+    {
+      "id": "finance-and-ecommerce",
+      "label": "Finance & Ecommerce",
+      "count": 79
+    },
+    {
+      "id": "general",
+      "label": "General",
+      "count": 192
+    },
+    {
+      "id": "images",
+      "label": "Images",
+      "count": 29
+    },
+    {
+      "id": "layout",
+      "label": "Layout",
+      "count": 63
+    },
+    {
+      "id": "maps-and-travel",
+      "label": "Maps & Travel",
+      "count": 43
+    },
+    {
+      "id": "media-and-devices",
+      "label": "Media & Devices",
+      "count": 108
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "count": 36
+    },
+    {
+      "id": "shapes",
+      "label": "Shapes",
+      "count": 26
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "count": 28
+    },
+    {
+      "id": "users",
+      "label": "Users",
+      "count": 41
+    },
+    {
+      "id": "weather",
+      "label": "Weather",
+      "count": 52
+    }
+  ],
+  "icons": [
+    {
+      "name": "ActivityHeartIcon",
+      "category": "general",
+      "fileName": "activity-heart.svg"
+    },
+    {
+      "name": "ActivityIcon",
+      "category": "general",
+      "fileName": "activity.svg"
+    },
+    {
+      "name": "AirplayIcon",
+      "category": "media-and-devices",
+      "fileName": "airplay.svg"
+    },
+    {
+      "name": "AirpodsIcon",
+      "category": "media-and-devices",
+      "fileName": "airpods.svg"
+    },
+    {
+      "name": "AlarmClockCheckIcon",
+      "category": "time",
+      "fileName": "alarm-clock-check.svg"
+    },
+    {
+      "name": "AlarmClockIcon",
+      "category": "time",
+      "fileName": "alarm-clock.svg"
+    },
+    {
+      "name": "AlarmClockMinusIcon",
+      "category": "time",
+      "fileName": "alarm-clock-minus.svg"
+    },
+    {
+      "name": "AlarmClockOffIcon",
+      "category": "time",
+      "fileName": "alarm-clock-off.svg"
+    },
+    {
+      "name": "AlarmClockPlusIcon",
+      "category": "time",
+      "fileName": "alarm-clock-plus.svg"
+    },
+    {
+      "name": "AlertCircleIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "alert-circle.svg"
+    },
+    {
+      "name": "AlertHexagonIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "alert-hexagon.svg"
+    },
+    {
+      "name": "AlertOctagonIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "alert-octagon.svg"
+    },
+    {
+      "name": "AlertSquareIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "alert-square.svg"
+    },
+    {
+      "name": "AlertTriangleIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "alert-triangle.svg"
+    },
+    {
+      "name": "AlignBottom01Icon",
+      "category": "layout",
+      "fileName": "align-bottom-01.svg"
+    },
+    {
+      "name": "AlignBottom02Icon",
+      "category": "layout",
+      "fileName": "align-bottom-02.svg"
+    },
+    {
+      "name": "AlignCenterIcon",
+      "category": "editor",
+      "fileName": "align-center.svg"
+    },
+    {
+      "name": "AlignHorizontalCentre01Icon",
+      "category": "layout",
+      "fileName": "align-horizontal-centre-01.svg"
+    },
+    {
+      "name": "AlignHorizontalCentre02Icon",
+      "category": "layout",
+      "fileName": "align-horizontal-centre-02.svg"
+    },
+    {
+      "name": "AlignJustifyIcon",
+      "category": "editor",
+      "fileName": "align-justify.svg"
+    },
+    {
+      "name": "AlignLeft01Icon",
+      "category": "layout",
+      "fileName": "align-left-01.svg"
+    },
+    {
+      "name": "AlignLeft02Icon",
+      "category": "layout",
+      "fileName": "align-left-02.svg"
+    },
+    {
+      "name": "AlignLeftIcon",
+      "category": "editor",
+      "fileName": "align-left.svg"
+    },
+    {
+      "name": "AlignRight01Icon",
+      "category": "layout",
+      "fileName": "align-right-01.svg"
+    },
+    {
+      "name": "AlignRight02Icon",
+      "category": "layout",
+      "fileName": "align-right-02.svg"
+    },
+    {
+      "name": "AlignRightIcon",
+      "category": "editor",
+      "fileName": "align-right.svg"
+    },
+    {
+      "name": "AlignTopArrow01Icon",
+      "category": "layout",
+      "fileName": "align-top-arrow-01.svg"
+    },
+    {
+      "name": "AlignTopArrow02Icon",
+      "category": "layout",
+      "fileName": "align-top-arrow-02.svg"
+    },
+    {
+      "name": "AlignVerticalCenter01Icon",
+      "category": "layout",
+      "fileName": "align-vertical-center-01.svg"
+    },
+    {
+      "name": "AlignVerticalCenter02Icon",
+      "category": "layout",
+      "fileName": "align-vertical-center-02.svg"
+    },
+    {
+      "name": "AnchorIcon",
+      "category": "general",
+      "fileName": "anchor.svg"
+    },
+    {
+      "name": "AnnotationAlertIcon",
+      "category": "communication",
+      "fileName": "annotation-alert.svg"
+    },
+    {
+      "name": "AnnotationCheckIcon",
+      "category": "communication",
+      "fileName": "annotation-check.svg"
+    },
+    {
+      "name": "AnnotationDotsIcon",
+      "category": "communication",
+      "fileName": "annotation-dots.svg"
+    },
+    {
+      "name": "AnnotationHeartIcon",
+      "category": "communication",
+      "fileName": "annotation-heart.svg"
+    },
+    {
+      "name": "AnnotationIcon",
+      "category": "communication",
+      "fileName": "annotation.svg"
+    },
+    {
+      "name": "AnnotationInfoIcon",
+      "category": "communication",
+      "fileName": "annotation-info.svg"
+    },
+    {
+      "name": "AnnotationPlusIcon",
+      "category": "communication",
+      "fileName": "annotation-plus.svg"
+    },
+    {
+      "name": "AnnotationQuestionIcon",
+      "category": "communication",
+      "fileName": "annotation-question.svg"
+    },
+    {
+      "name": "AnnotationXIcon",
+      "category": "communication",
+      "fileName": "annotation-x.svg"
+    },
+    {
+      "name": "Announcement01Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "announcement-01.svg"
+    },
+    {
+      "name": "Announcement02Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "announcement-02.svg"
+    },
+    {
+      "name": "Announcement03Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "announcement-03.svg"
+    },
+    {
+      "name": "ArchiveIcon",
+      "category": "general",
+      "fileName": "archive.svg"
+    },
+    {
+      "name": "ArrowBlockDownIcon",
+      "category": "arrows",
+      "fileName": "arrow-block-down.svg"
+    },
+    {
+      "name": "ArrowBlockLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-block-left.svg"
+    },
+    {
+      "name": "ArrowBlockRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-block-right.svg"
+    },
+    {
+      "name": "ArrowBlockUpIcon",
+      "category": "arrows",
+      "fileName": "arrow-block-up.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenDownIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-down.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenDownLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-down-left.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenDownRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-down-right.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-left.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-right.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenUpIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-up.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenUpLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-up-left.svg"
+    },
+    {
+      "name": "ArrowCircleBrokenUpRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-broken-up-right.svg"
+    },
+    {
+      "name": "ArrowCircleDownIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-down.svg"
+    },
+    {
+      "name": "ArrowCircleDownLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-down-left.svg"
+    },
+    {
+      "name": "ArrowCircleDownRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-down-right.svg"
+    },
+    {
+      "name": "ArrowCircleLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-left.svg"
+    },
+    {
+      "name": "ArrowCircleRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-right.svg"
+    },
+    {
+      "name": "ArrowCircleUpIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-up.svg"
+    },
+    {
+      "name": "ArrowCircleUpLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-up-left.svg"
+    },
+    {
+      "name": "ArrowCircleUpRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-circle-up-right.svg"
+    },
+    {
+      "name": "ArrowDownIcon",
+      "category": "arrows",
+      "fileName": "arrow-down.svg"
+    },
+    {
+      "name": "ArrowDownLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-down-left.svg"
+    },
+    {
+      "name": "ArrowDownRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-down-right.svg"
+    },
+    {
+      "name": "ArrowLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-left.svg"
+    },
+    {
+      "name": "ArrowNarrowDownIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-down.svg"
+    },
+    {
+      "name": "ArrowNarrowDownLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-down-left.svg"
+    },
+    {
+      "name": "ArrowNarrowDownRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-down-right.svg"
+    },
+    {
+      "name": "ArrowNarrowLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-left.svg"
+    },
+    {
+      "name": "ArrowNarrowRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-right.svg"
+    },
+    {
+      "name": "ArrowNarrowUpIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-up.svg"
+    },
+    {
+      "name": "ArrowNarrowUpLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-up-left.svg"
+    },
+    {
+      "name": "ArrowNarrowUpRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-narrow-up-right.svg"
+    },
+    {
+      "name": "ArrowRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-right.svg"
+    },
+    {
+      "name": "ArrowsDownIcon",
+      "category": "arrows",
+      "fileName": "arrows-down.svg"
+    },
+    {
+      "name": "ArrowsLeftIcon",
+      "category": "arrows",
+      "fileName": "arrows-left.svg"
+    },
+    {
+      "name": "ArrowSquareDownIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-down.svg"
+    },
+    {
+      "name": "ArrowSquareDownLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-down-left.svg"
+    },
+    {
+      "name": "ArrowSquareDownRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-down-right.svg"
+    },
+    {
+      "name": "ArrowSquareLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-left.svg"
+    },
+    {
+      "name": "ArrowSquareRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-right.svg"
+    },
+    {
+      "name": "ArrowSquareUpIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-up.svg"
+    },
+    {
+      "name": "ArrowSquareUpLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-up-left.svg"
+    },
+    {
+      "name": "ArrowSquareUpRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-square-up-right.svg"
+    },
+    {
+      "name": "ArrowsRightIcon",
+      "category": "arrows",
+      "fileName": "arrows-right.svg"
+    },
+    {
+      "name": "ArrowsTriangleIcon",
+      "category": "arrows",
+      "fileName": "arrows-triangle.svg"
+    },
+    {
+      "name": "ArrowsUpIcon",
+      "category": "arrows",
+      "fileName": "arrows-up.svg"
+    },
+    {
+      "name": "ArrowUpIcon",
+      "category": "arrows",
+      "fileName": "arrow-up.svg"
+    },
+    {
+      "name": "ArrowUpLeftIcon",
+      "category": "arrows",
+      "fileName": "arrow-up-left.svg"
+    },
+    {
+      "name": "ArrowUpRightIcon",
+      "category": "arrows",
+      "fileName": "arrow-up-right.svg"
+    },
+    {
+      "name": "Asterisk01Icon",
+      "category": "general",
+      "fileName": "asterisk-01.svg"
+    },
+    {
+      "name": "Asterisk02Icon",
+      "category": "general",
+      "fileName": "asterisk-02.svg"
+    },
+    {
+      "name": "Atom01Icon",
+      "category": "education",
+      "fileName": "atom-01.svg"
+    },
+    {
+      "name": "Atom02Icon",
+      "category": "education",
+      "fileName": "atom-02.svg"
+    },
+    {
+      "name": "AtSignIcon",
+      "category": "general",
+      "fileName": "at-sign.svg"
+    },
+    {
+      "name": "Attachment01Icon",
+      "category": "editor",
+      "fileName": "attachment-01.svg"
+    },
+    {
+      "name": "Attachment02Icon",
+      "category": "editor",
+      "fileName": "attachment-02.svg"
+    },
+    {
+      "name": "Award01Icon",
+      "category": "education",
+      "fileName": "award-01.svg"
+    },
+    {
+      "name": "Award02Icon",
+      "category": "education",
+      "fileName": "award-02.svg"
+    },
+    {
+      "name": "Award03Icon",
+      "category": "education",
+      "fileName": "award-03.svg"
+    },
+    {
+      "name": "Award04Icon",
+      "category": "education",
+      "fileName": "award-04.svg"
+    },
+    {
+      "name": "Award05Icon",
+      "category": "education",
+      "fileName": "award-05.svg"
+    },
+    {
+      "name": "BackpackIcon",
+      "category": "education",
+      "fileName": "backpack.svg"
+    },
+    {
+      "name": "BankIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "bank.svg"
+    },
+    {
+      "name": "BankNote01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "bank-note-01.svg"
+    },
+    {
+      "name": "BankNote02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "bank-note-02.svg"
+    },
+    {
+      "name": "BankNote03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "bank-note-03.svg"
+    },
+    {
+      "name": "BarChart01Icon",
+      "category": "charts",
+      "fileName": "bar-chart-01.svg"
+    },
+    {
+      "name": "BarChart02Icon",
+      "category": "charts",
+      "fileName": "bar-chart-02.svg"
+    },
+    {
+      "name": "BarChart03Icon",
+      "category": "charts",
+      "fileName": "bar-chart-03.svg"
+    },
+    {
+      "name": "BarChart04Icon",
+      "category": "charts",
+      "fileName": "bar-chart-04.svg"
+    },
+    {
+      "name": "BarChart05Icon",
+      "category": "charts",
+      "fileName": "bar-chart-05.svg"
+    },
+    {
+      "name": "BarChart06Icon",
+      "category": "charts",
+      "fileName": "bar-chart-06.svg"
+    },
+    {
+      "name": "BarChart07Icon",
+      "category": "charts",
+      "fileName": "bar-chart-07.svg"
+    },
+    {
+      "name": "BarChart08Icon",
+      "category": "charts",
+      "fileName": "bar-chart-08.svg"
+    },
+    {
+      "name": "BarChart09Icon",
+      "category": "charts",
+      "fileName": "bar-chart-09.svg"
+    },
+    {
+      "name": "BarChart10Icon",
+      "category": "charts",
+      "fileName": "bar-chart-10.svg"
+    },
+    {
+      "name": "BarChart11Icon",
+      "category": "charts",
+      "fileName": "bar-chart-11.svg"
+    },
+    {
+      "name": "BarChart12Icon",
+      "category": "charts",
+      "fileName": "bar-chart-12.svg"
+    },
+    {
+      "name": "BarChartCircle01Icon",
+      "category": "charts",
+      "fileName": "bar-chart-circle-01.svg"
+    },
+    {
+      "name": "BarChartCircle02Icon",
+      "category": "charts",
+      "fileName": "bar-chart-circle-02.svg"
+    },
+    {
+      "name": "BarChartCircle03Icon",
+      "category": "charts",
+      "fileName": "bar-chart-circle-03.svg"
+    },
+    {
+      "name": "BarChartSquare01Icon",
+      "category": "charts",
+      "fileName": "bar-chart-square-01.svg"
+    },
+    {
+      "name": "BarChartSquare02Icon",
+      "category": "charts",
+      "fileName": "bar-chart-square-02.svg"
+    },
+    {
+      "name": "BarChartSquare03Icon",
+      "category": "charts",
+      "fileName": "bar-chart-square-03.svg"
+    },
+    {
+      "name": "BarChartSquareDownIcon",
+      "category": "charts",
+      "fileName": "bar-chart-square-down.svg"
+    },
+    {
+      "name": "BarChartSquareMinusIcon",
+      "category": "charts",
+      "fileName": "bar-chart-square-minus.svg"
+    },
+    {
+      "name": "BarChartSquarePlusIcon",
+      "category": "charts",
+      "fileName": "bar-chart-square-plus.svg"
+    },
+    {
+      "name": "BarChartSquareUpIcon",
+      "category": "charts",
+      "fileName": "bar-chart-square-up.svg"
+    },
+    {
+      "name": "BarLineChartIcon",
+      "category": "charts",
+      "fileName": "bar-line-chart.svg"
+    },
+    {
+      "name": "BatteryCharging01Icon",
+      "category": "media-and-devices",
+      "fileName": "battery-charging-01.svg"
+    },
+    {
+      "name": "BatteryCharging02Icon",
+      "category": "media-and-devices",
+      "fileName": "battery-charging-02.svg"
+    },
+    {
+      "name": "BatteryEmptyIcon",
+      "category": "media-and-devices",
+      "fileName": "battery-empty.svg"
+    },
+    {
+      "name": "BatteryFullIcon",
+      "category": "media-and-devices",
+      "fileName": "battery-full.svg"
+    },
+    {
+      "name": "BatteryLowIcon",
+      "category": "media-and-devices",
+      "fileName": "battery-low.svg"
+    },
+    {
+      "name": "BatteryMidIcon",
+      "category": "media-and-devices",
+      "fileName": "battery-mid.svg"
+    },
+    {
+      "name": "Beaker01Icon",
+      "category": "education",
+      "fileName": "beaker-01.svg"
+    },
+    {
+      "name": "Beaker02Icon",
+      "category": "education",
+      "fileName": "beaker-02.svg"
+    },
+    {
+      "name": "Bell01Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-01.svg"
+    },
+    {
+      "name": "Bell02Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-02.svg"
+    },
+    {
+      "name": "Bell03Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-03.svg"
+    },
+    {
+      "name": "Bell04Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-04.svg"
+    },
+    {
+      "name": "BellMinusIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-minus.svg"
+    },
+    {
+      "name": "BellOff01Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-off-01.svg"
+    },
+    {
+      "name": "BellOff02Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-off-02.svg"
+    },
+    {
+      "name": "BellOff03Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-off-03.svg"
+    },
+    {
+      "name": "BellPlusIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-plus.svg"
+    },
+    {
+      "name": "BellRinging01Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-ringing-01.svg"
+    },
+    {
+      "name": "BellRinging02Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-ringing-02.svg"
+    },
+    {
+      "name": "BellRinging03Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-ringing-03.svg"
+    },
+    {
+      "name": "BellRinging04Icon",
+      "category": "alerts-and-feedback",
+      "fileName": "bell-ringing-04.svg"
+    },
+    {
+      "name": "BezierCurve01Icon",
+      "category": "editor",
+      "fileName": "bezier-curve-01.svg"
+    },
+    {
+      "name": "BezierCurve02Icon",
+      "category": "editor",
+      "fileName": "bezier-curve-02.svg"
+    },
+    {
+      "name": "BezierCurve03Icon",
+      "category": "editor",
+      "fileName": "bezier-curve-03.svg"
+    },
+    {
+      "name": "BluetoothConnectIcon",
+      "category": "media-and-devices",
+      "fileName": "bluetooth-connect.svg"
+    },
+    {
+      "name": "BluetoothOffIcon",
+      "category": "media-and-devices",
+      "fileName": "bluetooth-off.svg"
+    },
+    {
+      "name": "BluetoothOnIcon",
+      "category": "media-and-devices",
+      "fileName": "bluetooth-on.svg"
+    },
+    {
+      "name": "BluetoothSignalIcon",
+      "category": "media-and-devices",
+      "fileName": "bluetooth-signal.svg"
+    },
+    {
+      "name": "Bold01Icon",
+      "category": "editor",
+      "fileName": "bold-01.svg"
+    },
+    {
+      "name": "Bold02Icon",
+      "category": "editor",
+      "fileName": "bold-02.svg"
+    },
+    {
+      "name": "BoldSquareIcon",
+      "category": "editor",
+      "fileName": "bold-square.svg"
+    },
+    {
+      "name": "BookClosedIcon",
+      "category": "education",
+      "fileName": "book-closed.svg"
+    },
+    {
+      "name": "BookmarkAddIcon",
+      "category": "general",
+      "fileName": "bookmark-add.svg"
+    },
+    {
+      "name": "BookmarkCheckIcon",
+      "category": "general",
+      "fileName": "bookmark-check.svg"
+    },
+    {
+      "name": "BookmarkIcon",
+      "category": "general",
+      "fileName": "bookmark.svg"
+    },
+    {
+      "name": "BookmarkMinusIcon",
+      "category": "general",
+      "fileName": "bookmark-minus.svg"
+    },
+    {
+      "name": "BookmarkXIcon",
+      "category": "general",
+      "fileName": "bookmark-x.svg"
+    },
+    {
+      "name": "BookOpen01Icon",
+      "category": "education",
+      "fileName": "book-open-01.svg"
+    },
+    {
+      "name": "BookOpen02Icon",
+      "category": "education",
+      "fileName": "book-open-02.svg"
+    },
+    {
+      "name": "BoxIcon",
+      "category": "files",
+      "fileName": "box.svg"
+    },
+    {
+      "name": "BracketsCheckIcon",
+      "category": "development",
+      "fileName": "brackets-check.svg"
+    },
+    {
+      "name": "BracketsEllipsesIcon",
+      "category": "development",
+      "fileName": "brackets-ellipses.svg"
+    },
+    {
+      "name": "BracketsIcon",
+      "category": "development",
+      "fileName": "brackets.svg"
+    },
+    {
+      "name": "BracketsMinusIcon",
+      "category": "development",
+      "fileName": "brackets-minus.svg"
+    },
+    {
+      "name": "BracketsPlusIcon",
+      "category": "development",
+      "fileName": "brackets-plus.svg"
+    },
+    {
+      "name": "BracketsSlashIcon",
+      "category": "development",
+      "fileName": "brackets-slash.svg"
+    },
+    {
+      "name": "BracketsXIcon",
+      "category": "development",
+      "fileName": "brackets-x.svg"
+    },
+    {
+      "name": "Briefcase01Icon",
+      "category": "education",
+      "fileName": "briefcase-01.svg"
+    },
+    {
+      "name": "Briefcase02Icon",
+      "category": "education",
+      "fileName": "briefcase-02.svg"
+    },
+    {
+      "name": "BrowserIcon",
+      "category": "development",
+      "fileName": "browser.svg"
+    },
+    {
+      "name": "Brush01Icon",
+      "category": "editor",
+      "fileName": "brush-01.svg"
+    },
+    {
+      "name": "Brush02Icon",
+      "category": "editor",
+      "fileName": "brush-02.svg"
+    },
+    {
+      "name": "Brush03Icon",
+      "category": "editor",
+      "fileName": "brush-03.svg"
+    },
+    {
+      "name": "Building01Icon",
+      "category": "general",
+      "fileName": "building-01.svg"
+    },
+    {
+      "name": "Building02Icon",
+      "category": "general",
+      "fileName": "building-02.svg"
+    },
+    {
+      "name": "Building03Icon",
+      "category": "general",
+      "fileName": "building-03.svg"
+    },
+    {
+      "name": "Building04Icon",
+      "category": "general",
+      "fileName": "building-04.svg"
+    },
+    {
+      "name": "Building05Icon",
+      "category": "general",
+      "fileName": "building-05.svg"
+    },
+    {
+      "name": "Building06Icon",
+      "category": "general",
+      "fileName": "building-06.svg"
+    },
+    {
+      "name": "Building07Icon",
+      "category": "general",
+      "fileName": "building-07.svg"
+    },
+    {
+      "name": "Building08Icon",
+      "category": "general",
+      "fileName": "building-08.svg"
+    },
+    {
+      "name": "BusIcon",
+      "category": "maps-and-travel",
+      "fileName": "bus.svg"
+    },
+    {
+      "name": "CalculatorIcon",
+      "category": "education",
+      "fileName": "calculator.svg"
+    },
+    {
+      "name": "CalendarCheck01Icon",
+      "category": "time",
+      "fileName": "calendar-check-01.svg"
+    },
+    {
+      "name": "CalendarCheck02Icon",
+      "category": "time",
+      "fileName": "calendar-check-02.svg"
+    },
+    {
+      "name": "CalendarDateIcon",
+      "category": "time",
+      "fileName": "calendar-date.svg"
+    },
+    {
+      "name": "CalendarHeart01Icon",
+      "category": "time",
+      "fileName": "calendar-heart-01.svg"
+    },
+    {
+      "name": "CalendarHeart02Icon",
+      "category": "time",
+      "fileName": "calendar-heart-02.svg"
+    },
+    {
+      "name": "CalendarIcon",
+      "category": "time",
+      "fileName": "calendar.svg"
+    },
+    {
+      "name": "CalendarMinus01Icon",
+      "category": "time",
+      "fileName": "calendar-minus-01.svg"
+    },
+    {
+      "name": "CalendarMinus02Icon",
+      "category": "time",
+      "fileName": "calendar-minus-02.svg"
+    },
+    {
+      "name": "CalendarPlus01Icon",
+      "category": "time",
+      "fileName": "calendar-plus-01.svg"
+    },
+    {
+      "name": "CalendarPlus02Icon",
+      "category": "time",
+      "fileName": "calendar-plus-02.svg"
+    },
+    {
+      "name": "Camera01Icon",
+      "category": "images",
+      "fileName": "camera-01.svg"
+    },
+    {
+      "name": "Camera02Icon",
+      "category": "images",
+      "fileName": "camera-02.svg"
+    },
+    {
+      "name": "Camera03Icon",
+      "category": "images",
+      "fileName": "camera-03.svg"
+    },
+    {
+      "name": "CameraLensIcon",
+      "category": "images",
+      "fileName": "camera-lens.svg"
+    },
+    {
+      "name": "CameraOffIcon",
+      "category": "images",
+      "fileName": "camera-off.svg"
+    },
+    {
+      "name": "CameraPlusIcon",
+      "category": "images",
+      "fileName": "camera-plus.svg"
+    },
+    {
+      "name": "Certificate01Icon",
+      "category": "education",
+      "fileName": "certificate-01.svg"
+    },
+    {
+      "name": "Certificate02Icon",
+      "category": "education",
+      "fileName": "certificate-02.svg"
+    },
+    {
+      "name": "ChartBreakoutCircleIcon",
+      "category": "charts",
+      "fileName": "chart-breakout-circle.svg"
+    },
+    {
+      "name": "ChartBreakoutSquareIcon",
+      "category": "charts",
+      "fileName": "chart-breakout-square.svg"
+    },
+    {
+      "name": "CheckCircleBrokenIcon",
+      "category": "general",
+      "fileName": "check-circle-broken.svg"
+    },
+    {
+      "name": "CheckCircleIcon",
+      "category": "general",
+      "fileName": "check-circle.svg"
+    },
+    {
+      "name": "CheckDone01Icon",
+      "category": "general",
+      "fileName": "check-done-01.svg"
+    },
+    {
+      "name": "CheckDone02Icon",
+      "category": "general",
+      "fileName": "check-done-02.svg"
+    },
+    {
+      "name": "CheckHeartIcon",
+      "category": "general",
+      "fileName": "check-heart.svg"
+    },
+    {
+      "name": "CheckIcon",
+      "category": "general",
+      "fileName": "check.svg"
+    },
+    {
+      "name": "CheckSquareBrokenIcon",
+      "category": "general",
+      "fileName": "check-square-broken.svg"
+    },
+    {
+      "name": "CheckSquareIcon",
+      "category": "general",
+      "fileName": "check-square.svg"
+    },
+    {
+      "name": "CheckVerified01Icon",
+      "category": "general",
+      "fileName": "check-verified-01.svg"
+    },
+    {
+      "name": "CheckVerified02Icon",
+      "category": "general",
+      "fileName": "check-verified-02.svg"
+    },
+    {
+      "name": "CheckVerified03Icon",
+      "category": "general",
+      "fileName": "check-verified-03.svg"
+    },
+    {
+      "name": "ChevronDownDoubleIcon",
+      "category": "arrows",
+      "fileName": "chevron-down-double.svg"
+    },
+    {
+      "name": "ChevronDownIcon",
+      "category": "arrows",
+      "fileName": "chevron-down.svg"
+    },
+    {
+      "name": "ChevronLeftDoubleIcon",
+      "category": "arrows",
+      "fileName": "chevron-left-double.svg"
+    },
+    {
+      "name": "ChevronLeftIcon",
+      "category": "arrows",
+      "fileName": "chevron-left.svg"
+    },
+    {
+      "name": "ChevronRightDoubleIcon",
+      "category": "arrows",
+      "fileName": "chevron-right-double.svg"
+    },
+    {
+      "name": "ChevronRightIcon",
+      "category": "arrows",
+      "fileName": "chevron-right.svg"
+    },
+    {
+      "name": "ChevronSelectorHorizontalIcon",
+      "category": "arrows",
+      "fileName": "chevron-selector-horizontal.svg"
+    },
+    {
+      "name": "ChevronSelectorVerticalIcon",
+      "category": "arrows",
+      "fileName": "chevron-selector-vertical.svg"
+    },
+    {
+      "name": "ChevronUpDoubleIcon",
+      "category": "arrows",
+      "fileName": "chevron-up-double.svg"
+    },
+    {
+      "name": "ChevronUpIcon",
+      "category": "arrows",
+      "fileName": "chevron-up.svg"
+    },
+    {
+      "name": "ChromeCastIcon",
+      "category": "media-and-devices",
+      "fileName": "chrome-cast.svg"
+    },
+    {
+      "name": "CircleCutIcon",
+      "category": "editor",
+      "fileName": "circle-cut.svg"
+    },
+    {
+      "name": "CircleIcon",
+      "category": "shapes",
+      "fileName": "circle.svg"
+    },
+    {
+      "name": "ClapperboardIcon",
+      "category": "media-and-devices",
+      "fileName": "clapperboard.svg"
+    },
+    {
+      "name": "ClipboardAttachmentIcon",
+      "category": "files",
+      "fileName": "clipboard-attachment.svg"
+    },
+    {
+      "name": "ClipboardCheckIcon",
+      "category": "files",
+      "fileName": "clipboard-check.svg"
+    },
+    {
+      "name": "ClipboardDownloadIcon",
+      "category": "files",
+      "fileName": "clipboard-download.svg"
+    },
+    {
+      "name": "ClipboardIcon",
+      "category": "files",
+      "fileName": "clipboard.svg"
+    },
+    {
+      "name": "ClipboardMinusIcon",
+      "category": "files",
+      "fileName": "clipboard-minus.svg"
+    },
+    {
+      "name": "ClipboardPlusIcon",
+      "category": "files",
+      "fileName": "clipboard-plus.svg"
+    },
+    {
+      "name": "ClipboardXIcon",
+      "category": "files",
+      "fileName": "clipboard-x.svg"
+    },
+    {
+      "name": "ClockCheckIcon",
+      "category": "time",
+      "fileName": "clock-check.svg"
+    },
+    {
+      "name": "ClockFastForwardIcon",
+      "category": "time",
+      "fileName": "clock-fast-forward.svg"
+    },
+    {
+      "name": "ClockIcon",
+      "category": "time",
+      "fileName": "clock.svg"
+    },
+    {
+      "name": "ClockPlusIcon",
+      "category": "time",
+      "fileName": "clock-plus.svg"
+    },
+    {
+      "name": "ClockRefreshIcon",
+      "category": "time",
+      "fileName": "clock-refresh.svg"
+    },
+    {
+      "name": "ClockRewindIcon",
+      "category": "time",
+      "fileName": "clock-rewind.svg"
+    },
+    {
+      "name": "ClockSnoozeIcon",
+      "category": "time",
+      "fileName": "clock-snooze.svg"
+    },
+    {
+      "name": "ClockStopwatchIcon",
+      "category": "time",
+      "fileName": "clock-stopwatch.svg"
+    },
+    {
+      "name": "Cloud01Icon",
+      "category": "weather",
+      "fileName": "cloud-01.svg"
+    },
+    {
+      "name": "Cloud02Icon",
+      "category": "weather",
+      "fileName": "cloud-02.svg"
+    },
+    {
+      "name": "Cloud03Icon",
+      "category": "weather",
+      "fileName": "cloud-03.svg"
+    },
+    {
+      "name": "CloudBlank01Icon",
+      "category": "general",
+      "fileName": "cloud-blank-01.svg"
+    },
+    {
+      "name": "CloudBlank02Icon",
+      "category": "general",
+      "fileName": "cloud-blank-02.svg"
+    },
+    {
+      "name": "CloudLightningIcon",
+      "category": "weather",
+      "fileName": "cloud-lightning.svg"
+    },
+    {
+      "name": "CloudMoonIcon",
+      "category": "weather",
+      "fileName": "cloud-moon.svg"
+    },
+    {
+      "name": "CloudOffIcon",
+      "category": "weather",
+      "fileName": "cloud-off.svg"
+    },
+    {
+      "name": "CloudRaining01Icon",
+      "category": "weather",
+      "fileName": "cloud-raining-01.svg"
+    },
+    {
+      "name": "CloudRaining02Icon",
+      "category": "weather",
+      "fileName": "cloud-raining-02.svg"
+    },
+    {
+      "name": "CloudRaining03Icon",
+      "category": "weather",
+      "fileName": "cloud-raining-03.svg"
+    },
+    {
+      "name": "CloudRaining04Icon",
+      "category": "weather",
+      "fileName": "cloud-raining-04.svg"
+    },
+    {
+      "name": "CloudRaining05Icon",
+      "category": "weather",
+      "fileName": "cloud-raining-05.svg"
+    },
+    {
+      "name": "CloudRaining06Icon",
+      "category": "weather",
+      "fileName": "cloud-raining-06.svg"
+    },
+    {
+      "name": "CloudSnowing01Icon",
+      "category": "weather",
+      "fileName": "cloud-snowing-01.svg"
+    },
+    {
+      "name": "CloudSnowing02Icon",
+      "category": "weather",
+      "fileName": "cloud-snowing-02.svg"
+    },
+    {
+      "name": "CloudSun01Icon",
+      "category": "weather",
+      "fileName": "cloud-sun-01.svg"
+    },
+    {
+      "name": "CloudSun02Icon",
+      "category": "weather",
+      "fileName": "cloud-sun-02.svg"
+    },
+    {
+      "name": "CloudSun03Icon",
+      "category": "weather",
+      "fileName": "cloud-sun-03.svg"
+    },
+    {
+      "name": "Code01Icon",
+      "category": "development",
+      "fileName": "code-01.svg"
+    },
+    {
+      "name": "Code02Icon",
+      "category": "development",
+      "fileName": "code-02.svg"
+    },
+    {
+      "name": "CodeBrowserIcon",
+      "category": "development",
+      "fileName": "code-browser.svg"
+    },
+    {
+      "name": "CodeCircle01Icon",
+      "category": "development",
+      "fileName": "code-circle-01.svg"
+    },
+    {
+      "name": "CodeCircle02Icon",
+      "category": "development",
+      "fileName": "code-circle-02.svg"
+    },
+    {
+      "name": "CodeCircle03Icon",
+      "category": "development",
+      "fileName": "code-circle-03.svg"
+    },
+    {
+      "name": "CodepenIcon",
+      "category": "development",
+      "fileName": "codepen.svg"
+    },
+    {
+      "name": "CodeSnippet01Icon",
+      "category": "editor",
+      "fileName": "code-snippet-01.svg"
+    },
+    {
+      "name": "CodeSnippet02Icon",
+      "category": "editor",
+      "fileName": "code-snippet-02.svg"
+    },
+    {
+      "name": "CodeSquare01Icon",
+      "category": "development",
+      "fileName": "code-square-01.svg"
+    },
+    {
+      "name": "CodeSquare02Icon",
+      "category": "development",
+      "fileName": "code-square-02.svg"
+    },
+    {
+      "name": "Coins01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-01.svg"
+    },
+    {
+      "name": "Coins02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-02.svg"
+    },
+    {
+      "name": "Coins03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-03.svg"
+    },
+    {
+      "name": "Coins04Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-04.svg"
+    },
+    {
+      "name": "CoinsHandIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-hand.svg"
+    },
+    {
+      "name": "CoinsStacked01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-stacked-01.svg"
+    },
+    {
+      "name": "CoinsStacked02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-stacked-02.svg"
+    },
+    {
+      "name": "CoinsStacked03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-stacked-03.svg"
+    },
+    {
+      "name": "CoinsStacked04Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-stacked-04.svg"
+    },
+    {
+      "name": "CoinsSwap01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-swap-01.svg"
+    },
+    {
+      "name": "CoinsSwap02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "coins-swap-02.svg"
+    },
+    {
+      "name": "ColorsIcon",
+      "category": "images",
+      "fileName": "colors.svg"
+    },
+    {
+      "name": "Columns01Icon",
+      "category": "layout",
+      "fileName": "columns-01.svg"
+    },
+    {
+      "name": "Columns02Icon",
+      "category": "layout",
+      "fileName": "columns-02.svg"
+    },
+    {
+      "name": "Columns03Icon",
+      "category": "layout",
+      "fileName": "columns-03.svg"
+    },
+    {
+      "name": "CommandIcon",
+      "category": "editor",
+      "fileName": "command.svg"
+    },
+    {
+      "name": "Compass01Icon",
+      "category": "maps-and-travel",
+      "fileName": "compass-01.svg"
+    },
+    {
+      "name": "Compass02Icon",
+      "category": "maps-and-travel",
+      "fileName": "compass-02.svg"
+    },
+    {
+      "name": "Compass03Icon",
+      "category": "maps-and-travel",
+      "fileName": "compass-03.svg"
+    },
+    {
+      "name": "CompassIcon",
+      "category": "education",
+      "fileName": "compass.svg"
+    },
+    {
+      "name": "ContainerIcon",
+      "category": "development",
+      "fileName": "container.svg"
+    },
+    {
+      "name": "Contrast01Icon",
+      "category": "editor",
+      "fileName": "contrast-01.svg"
+    },
+    {
+      "name": "Contrast02Icon",
+      "category": "editor",
+      "fileName": "contrast-02.svg"
+    },
+    {
+      "name": "Contrast03Icon",
+      "category": "editor",
+      "fileName": "contrast-03.svg"
+    },
+    {
+      "name": "Copy01Icon",
+      "category": "general",
+      "fileName": "copy-01.svg"
+    },
+    {
+      "name": "Copy02Icon",
+      "category": "general",
+      "fileName": "copy-02.svg"
+    },
+    {
+      "name": "Copy03Icon",
+      "category": "general",
+      "fileName": "copy-03.svg"
+    },
+    {
+      "name": "Copy04Icon",
+      "category": "general",
+      "fileName": "copy-04.svg"
+    },
+    {
+      "name": "Copy05Icon",
+      "category": "general",
+      "fileName": "copy-05.svg"
+    },
+    {
+      "name": "Copy06Icon",
+      "category": "general",
+      "fileName": "copy-06.svg"
+    },
+    {
+      "name": "Copy07Icon",
+      "category": "general",
+      "fileName": "copy-07.svg"
+    },
+    {
+      "name": "CornerDownLeftIcon",
+      "category": "arrows",
+      "fileName": "corner-down-left.svg"
+    },
+    {
+      "name": "CornerDownRightIcon",
+      "category": "arrows",
+      "fileName": "corner-down-right.svg"
+    },
+    {
+      "name": "CornerLeftDownIcon",
+      "category": "arrows",
+      "fileName": "corner-left-down.svg"
+    },
+    {
+      "name": "CornerLeftUpIcon",
+      "category": "arrows",
+      "fileName": "corner-left-up.svg"
+    },
+    {
+      "name": "CornerRightDownIcon",
+      "category": "arrows",
+      "fileName": "corner-right-down.svg"
+    },
+    {
+      "name": "CornerRightUpIcon",
+      "category": "arrows",
+      "fileName": "corner-right-up.svg"
+    },
+    {
+      "name": "CornerUpLeftIcon",
+      "category": "arrows",
+      "fileName": "corner-up-left.svg"
+    },
+    {
+      "name": "CornerUpRightIcon",
+      "category": "arrows",
+      "fileName": "corner-up-right.svg"
+    },
+    {
+      "name": "CpuChip01Icon",
+      "category": "development",
+      "fileName": "cpu-chip-01.svg"
+    },
+    {
+      "name": "CpuChip02Icon",
+      "category": "development",
+      "fileName": "cpu-chip-02.svg"
+    },
+    {
+      "name": "CreditCard01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-01.svg"
+    },
+    {
+      "name": "CreditCard02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-02.svg"
+    },
+    {
+      "name": "CreditCardCheckIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-check.svg"
+    },
+    {
+      "name": "CreditCardDownIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-down.svg"
+    },
+    {
+      "name": "CreditCardDownloadIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-download.svg"
+    },
+    {
+      "name": "CreditCardEditIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-edit.svg"
+    },
+    {
+      "name": "CreditCardLockIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-lock.svg"
+    },
+    {
+      "name": "CreditCardMinusIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-minus.svg"
+    },
+    {
+      "name": "CreditCardPlusIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-plus.svg"
+    },
+    {
+      "name": "CreditCardRefreshIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-refresh.svg"
+    },
+    {
+      "name": "CreditCardSearchIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-search.svg"
+    },
+    {
+      "name": "CreditCardShieldIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-shield.svg"
+    },
+    {
+      "name": "CreditCardUpIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-up.svg"
+    },
+    {
+      "name": "CreditCardUploadIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-upload.svg"
+    },
+    {
+      "name": "CreditCardXIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "credit-card-x.svg"
+    },
+    {
+      "name": "Crop01Icon",
+      "category": "editor",
+      "fileName": "crop-01.svg"
+    },
+    {
+      "name": "Crop02Icon",
+      "category": "editor",
+      "fileName": "crop-02.svg"
+    },
+    {
+      "name": "Cryptocurrency01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "cryptocurrency-01.svg"
+    },
+    {
+      "name": "Cryptocurrency02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "cryptocurrency-02.svg"
+    },
+    {
+      "name": "Cryptocurrency03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "cryptocurrency-03.svg"
+    },
+    {
+      "name": "Cryptocurrency04Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "cryptocurrency-04.svg"
+    },
+    {
+      "name": "Cube01Icon",
+      "category": "shapes",
+      "fileName": "cube-01.svg"
+    },
+    {
+      "name": "Cube02Icon",
+      "category": "shapes",
+      "fileName": "cube-02.svg"
+    },
+    {
+      "name": "Cube03Icon",
+      "category": "shapes",
+      "fileName": "cube-03.svg"
+    },
+    {
+      "name": "Cube04Icon",
+      "category": "shapes",
+      "fileName": "cube-04.svg"
+    },
+    {
+      "name": "CubeOutlineIcon",
+      "category": "shapes",
+      "fileName": "cube-outline.svg"
+    },
+    {
+      "name": "CurrencyBitcoinCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-bitcoin-circle.svg"
+    },
+    {
+      "name": "CurrencyBitcoinIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-bitcoin.svg"
+    },
+    {
+      "name": "CurrencyDollarCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-dollar-circle.svg"
+    },
+    {
+      "name": "CurrencyDollarIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-dollar.svg"
+    },
+    {
+      "name": "CurrencyEthereumCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-ethereum-circle.svg"
+    },
+    {
+      "name": "CurrencyEthereumIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-ethereum.svg"
+    },
+    {
+      "name": "CurrencyEuroCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-euro-circle.svg"
+    },
+    {
+      "name": "CurrencyEuroIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-euro.svg"
+    },
+    {
+      "name": "CurrencyPoundCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-pound-circle.svg"
+    },
+    {
+      "name": "CurrencyPoundIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-pound.svg"
+    },
+    {
+      "name": "CurrencyRubleCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-ruble-circle.svg"
+    },
+    {
+      "name": "CurrencyRubleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-ruble.svg"
+    },
+    {
+      "name": "CurrencyRupeeCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-rupee-circle.svg"
+    },
+    {
+      "name": "CurrencyRupeeIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-rupee.svg"
+    },
+    {
+      "name": "CurrencyYenCircleIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-yen-circle.svg"
+    },
+    {
+      "name": "CurrencyYenIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "currency-yen.svg"
+    },
+    {
+      "name": "Cursor01Icon",
+      "category": "editor",
+      "fileName": "cursor-01.svg"
+    },
+    {
+      "name": "Cursor02Icon",
+      "category": "editor",
+      "fileName": "cursor-02.svg"
+    },
+    {
+      "name": "Cursor03Icon",
+      "category": "editor",
+      "fileName": "cursor-03.svg"
+    },
+    {
+      "name": "Cursor04Icon",
+      "category": "editor",
+      "fileName": "cursor-04.svg"
+    },
+    {
+      "name": "CursorBoxIcon",
+      "category": "editor",
+      "fileName": "cursor-box.svg"
+    },
+    {
+      "name": "CursorClick01Icon",
+      "category": "editor",
+      "fileName": "cursor-click-01.svg"
+    },
+    {
+      "name": "CursorClick02Icon",
+      "category": "editor",
+      "fileName": "cursor-click-02.svg"
+    },
+    {
+      "name": "Database01Icon",
+      "category": "development",
+      "fileName": "database-01.svg"
+    },
+    {
+      "name": "Database02Icon",
+      "category": "development",
+      "fileName": "database-02.svg"
+    },
+    {
+      "name": "Database03Icon",
+      "category": "development",
+      "fileName": "database-03.svg"
+    },
+    {
+      "name": "Dataflow01Icon",
+      "category": "development",
+      "fileName": "dataflow-01.svg"
+    },
+    {
+      "name": "Dataflow02Icon",
+      "category": "development",
+      "fileName": "dataflow-02.svg"
+    },
+    {
+      "name": "Dataflow03Icon",
+      "category": "development",
+      "fileName": "dataflow-03.svg"
+    },
+    {
+      "name": "Dataflow04Icon",
+      "category": "development",
+      "fileName": "dataflow-04.svg"
+    },
+    {
+      "name": "DataIcon",
+      "category": "development",
+      "fileName": "data.svg"
+    },
+    {
+      "name": "DeleteIcon",
+      "category": "editor",
+      "fileName": "delete.svg"
+    },
+    {
+      "name": "Diamond01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "diamond-01.svg"
+    },
+    {
+      "name": "Diamond02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "diamond-02.svg"
+    },
+    {
+      "name": "Dice1Icon",
+      "category": "shapes",
+      "fileName": "dice-1.svg"
+    },
+    {
+      "name": "Dice2Icon",
+      "category": "shapes",
+      "fileName": "dice-2.svg"
+    },
+    {
+      "name": "Dice3Icon",
+      "category": "shapes",
+      "fileName": "dice-3.svg"
+    },
+    {
+      "name": "Dice4Icon",
+      "category": "shapes",
+      "fileName": "dice-4.svg"
+    },
+    {
+      "name": "Dice5Icon",
+      "category": "shapes",
+      "fileName": "dice-5.svg"
+    },
+    {
+      "name": "Dice6Icon",
+      "category": "shapes",
+      "fileName": "dice-6.svg"
+    },
+    {
+      "name": "Disc01Icon",
+      "category": "media-and-devices",
+      "fileName": "disc-01.svg"
+    },
+    {
+      "name": "Disc02Icon",
+      "category": "media-and-devices",
+      "fileName": "disc-02.svg"
+    },
+    {
+      "name": "DistributeSpacingHorizontalIcon",
+      "category": "layout",
+      "fileName": "distribute-spacing-horizontal.svg"
+    },
+    {
+      "name": "DistributeSpacingVerticalIcon",
+      "category": "layout",
+      "fileName": "distribute-spacing-vertical.svg"
+    },
+    {
+      "name": "Divide01Icon",
+      "category": "general",
+      "fileName": "divide-01.svg"
+    },
+    {
+      "name": "Divide02Icon",
+      "category": "general",
+      "fileName": "divide-02.svg"
+    },
+    {
+      "name": "Divide03Icon",
+      "category": "general",
+      "fileName": "divide-03.svg"
+    },
+    {
+      "name": "DividerIcon",
+      "category": "layout",
+      "fileName": "divider.svg"
+    },
+    {
+      "name": "DotIcon",
+      "category": "shapes",
+      "fileName": "dot.svg"
+    },
+    {
+      "name": "Dotpoints01Icon",
+      "category": "editor",
+      "fileName": "dotpoints-01.svg"
+    },
+    {
+      "name": "Dotpoints02Icon",
+      "category": "editor",
+      "fileName": "dotpoints-02.svg"
+    },
+    {
+      "name": "DotsGridIcon",
+      "category": "general",
+      "fileName": "dots-grid.svg"
+    },
+    {
+      "name": "DotsHorizontalIcon",
+      "category": "general",
+      "fileName": "dots-horizontal.svg"
+    },
+    {
+      "name": "DotsVerticalIcon",
+      "category": "general",
+      "fileName": "dots-vertical.svg"
+    },
+    {
+      "name": "Download01Icon",
+      "category": "general",
+      "fileName": "download-01.svg"
+    },
+    {
+      "name": "Download02Icon",
+      "category": "general",
+      "fileName": "download-02.svg"
+    },
+    {
+      "name": "Download03Icon",
+      "category": "general",
+      "fileName": "download-03.svg"
+    },
+    {
+      "name": "Download04Icon",
+      "category": "general",
+      "fileName": "download-04.svg"
+    },
+    {
+      "name": "DownloadCloud01Icon",
+      "category": "general",
+      "fileName": "download-cloud-01.svg"
+    },
+    {
+      "name": "DownloadCloud02Icon",
+      "category": "general",
+      "fileName": "download-cloud-02.svg"
+    },
+    {
+      "name": "DropIcon",
+      "category": "editor",
+      "fileName": "drop.svg"
+    },
+    {
+      "name": "Droplets01Icon",
+      "category": "weather",
+      "fileName": "droplets-01.svg"
+    },
+    {
+      "name": "Droplets02Icon",
+      "category": "weather",
+      "fileName": "droplets-02.svg"
+    },
+    {
+      "name": "Droplets03Icon",
+      "category": "weather",
+      "fileName": "droplets-03.svg"
+    },
+    {
+      "name": "DropperIcon",
+      "category": "editor",
+      "fileName": "dropper.svg"
+    },
+    {
+      "name": "Edit01Icon",
+      "category": "general",
+      "fileName": "edit-01.svg"
+    },
+    {
+      "name": "Edit02Icon",
+      "category": "general",
+      "fileName": "edit-02.svg"
+    },
+    {
+      "name": "Edit03Icon",
+      "category": "general",
+      "fileName": "edit-03.svg"
+    },
+    {
+      "name": "Edit04Icon",
+      "category": "general",
+      "fileName": "edit-04.svg"
+    },
+    {
+      "name": "Edit05Icon",
+      "category": "general",
+      "fileName": "edit-05.svg"
+    },
+    {
+      "name": "EditorColorsIcon",
+      "category": "editor",
+      "fileName": "editor-colors.svg"
+    },
+    {
+      "name": "EqualIcon",
+      "category": "general",
+      "fileName": "equal.svg"
+    },
+    {
+      "name": "EqualNotIcon",
+      "category": "general",
+      "fileName": "equal-not.svg"
+    },
+    {
+      "name": "EraserIcon",
+      "category": "editor",
+      "fileName": "eraser.svg"
+    },
+    {
+      "name": "Expand01Icon",
+      "category": "arrows",
+      "fileName": "expand-01.svg"
+    },
+    {
+      "name": "Expand02Icon",
+      "category": "arrows",
+      "fileName": "expand-02.svg"
+    },
+    {
+      "name": "Expand03Icon",
+      "category": "arrows",
+      "fileName": "expand-03.svg"
+    },
+    {
+      "name": "Expand04Icon",
+      "category": "arrows",
+      "fileName": "expand-04.svg"
+    },
+    {
+      "name": "Expand05Icon",
+      "category": "arrows",
+      "fileName": "expand-05.svg"
+    },
+    {
+      "name": "Expand06Icon",
+      "category": "arrows",
+      "fileName": "expand-06.svg"
+    },
+    {
+      "name": "EyeIcon",
+      "category": "general",
+      "fileName": "eye.svg"
+    },
+    {
+      "name": "EyeOffIcon",
+      "category": "general",
+      "fileName": "eye-off.svg"
+    },
+    {
+      "name": "FaceContentIcon",
+      "category": "users",
+      "fileName": "face-content.svg"
+    },
+    {
+      "name": "FaceFrownIcon",
+      "category": "users",
+      "fileName": "face-frown.svg"
+    },
+    {
+      "name": "FaceHappyIcon",
+      "category": "users",
+      "fileName": "face-happy.svg"
+    },
+    {
+      "name": "FaceIdIcon",
+      "category": "security",
+      "fileName": "face-id.svg"
+    },
+    {
+      "name": "FaceIdSquareIcon",
+      "category": "security",
+      "fileName": "face-id-square.svg"
+    },
+    {
+      "name": "FaceNeutralIcon",
+      "category": "users",
+      "fileName": "face-neutral.svg"
+    },
+    {
+      "name": "FaceSadIcon",
+      "category": "users",
+      "fileName": "face-sad.svg"
+    },
+    {
+      "name": "FaceSmileIcon",
+      "category": "users",
+      "fileName": "face-smile.svg"
+    },
+    {
+      "name": "FaceWinkIcon",
+      "category": "users",
+      "fileName": "face-wink.svg"
+    },
+    {
+      "name": "FastBackwardIcon",
+      "category": "media-and-devices",
+      "fileName": "fast-backward.svg"
+    },
+    {
+      "name": "FastForwardIcon",
+      "category": "media-and-devices",
+      "fileName": "fast-forward.svg"
+    },
+    {
+      "name": "FeatherIcon",
+      "category": "editor",
+      "fileName": "feather.svg"
+    },
+    {
+      "name": "FigmaIcon",
+      "category": "editor",
+      "fileName": "figma.svg"
+    },
+    {
+      "name": "File01Icon",
+      "category": "files",
+      "fileName": "file-01.svg"
+    },
+    {
+      "name": "File02Icon",
+      "category": "files",
+      "fileName": "file-02.svg"
+    },
+    {
+      "name": "File03Icon",
+      "category": "files",
+      "fileName": "file-03.svg"
+    },
+    {
+      "name": "File04Icon",
+      "category": "files",
+      "fileName": "file-04.svg"
+    },
+    {
+      "name": "File05Icon",
+      "category": "files",
+      "fileName": "file-05.svg"
+    },
+    {
+      "name": "File06Icon",
+      "category": "files",
+      "fileName": "file-06.svg"
+    },
+    {
+      "name": "File07Icon",
+      "category": "files",
+      "fileName": "file-07.svg"
+    },
+    {
+      "name": "FileAttachment01Icon",
+      "category": "files",
+      "fileName": "file-attachment-01.svg"
+    },
+    {
+      "name": "FileAttachment02Icon",
+      "category": "files",
+      "fileName": "file-attachment-02.svg"
+    },
+    {
+      "name": "FileAttachment03Icon",
+      "category": "files",
+      "fileName": "file-attachment-03.svg"
+    },
+    {
+      "name": "FileAttachment04Icon",
+      "category": "files",
+      "fileName": "file-attachment-04.svg"
+    },
+    {
+      "name": "FileAttachment05Icon",
+      "category": "files",
+      "fileName": "file-attachment-05.svg"
+    },
+    {
+      "name": "FileCheck01Icon",
+      "category": "files",
+      "fileName": "file-check-01.svg"
+    },
+    {
+      "name": "FileCheck02Icon",
+      "category": "files",
+      "fileName": "file-check-02.svg"
+    },
+    {
+      "name": "FileCheck03Icon",
+      "category": "files",
+      "fileName": "file-check-03.svg"
+    },
+    {
+      "name": "FileCode01Icon",
+      "category": "development",
+      "fileName": "file-code-01.svg"
+    },
+    {
+      "name": "FileCode02Icon",
+      "category": "development",
+      "fileName": "file-code-02.svg"
+    },
+    {
+      "name": "FileDownload01Icon",
+      "category": "files",
+      "fileName": "file-download-01.svg"
+    },
+    {
+      "name": "FileDownload02Icon",
+      "category": "files",
+      "fileName": "file-download-02.svg"
+    },
+    {
+      "name": "FileDownload03Icon",
+      "category": "files",
+      "fileName": "file-download-03.svg"
+    },
+    {
+      "name": "FileHeart01Icon",
+      "category": "files",
+      "fileName": "file-heart-01.svg"
+    },
+    {
+      "name": "FileHeart02Icon",
+      "category": "files",
+      "fileName": "file-heart-02.svg"
+    },
+    {
+      "name": "FileHeart03Icon",
+      "category": "files",
+      "fileName": "file-heart-03.svg"
+    },
+    {
+      "name": "FileLock01Icon",
+      "category": "security",
+      "fileName": "file-lock-01.svg"
+    },
+    {
+      "name": "FileLock02Icon",
+      "category": "security",
+      "fileName": "file-lock-02.svg"
+    },
+    {
+      "name": "FileLock03Icon",
+      "category": "security",
+      "fileName": "file-lock-03.svg"
+    },
+    {
+      "name": "FileMinus01Icon",
+      "category": "files",
+      "fileName": "file-minus-01.svg"
+    },
+    {
+      "name": "FileMinus02Icon",
+      "category": "files",
+      "fileName": "file-minus-02.svg"
+    },
+    {
+      "name": "FileMinus03Icon",
+      "category": "files",
+      "fileName": "file-minus-03.svg"
+    },
+    {
+      "name": "FilePlus01Icon",
+      "category": "files",
+      "fileName": "file-plus-01.svg"
+    },
+    {
+      "name": "FilePlus02Icon",
+      "category": "files",
+      "fileName": "file-plus-02.svg"
+    },
+    {
+      "name": "FilePlus03Icon",
+      "category": "files",
+      "fileName": "file-plus-03.svg"
+    },
+    {
+      "name": "FileQuestion01Icon",
+      "category": "files",
+      "fileName": "file-question-01.svg"
+    },
+    {
+      "name": "FileQuestion02Icon",
+      "category": "files",
+      "fileName": "file-question-02.svg"
+    },
+    {
+      "name": "FileQuestion03Icon",
+      "category": "files",
+      "fileName": "file-question-03.svg"
+    },
+    {
+      "name": "FileSearch01Icon",
+      "category": "files",
+      "fileName": "file-search-01.svg"
+    },
+    {
+      "name": "FileSearch02Icon",
+      "category": "files",
+      "fileName": "file-search-02.svg"
+    },
+    {
+      "name": "FileSearch03Icon",
+      "category": "files",
+      "fileName": "file-search-03.svg"
+    },
+    {
+      "name": "FileShield01Icon",
+      "category": "security",
+      "fileName": "file-shield-01.svg"
+    },
+    {
+      "name": "FileShield02Icon",
+      "category": "security",
+      "fileName": "file-shield-02.svg"
+    },
+    {
+      "name": "FileShield03Icon",
+      "category": "security",
+      "fileName": "file-shield-03.svg"
+    },
+    {
+      "name": "FileX01Icon",
+      "category": "files",
+      "fileName": "file-x-01.svg"
+    },
+    {
+      "name": "FileX02Icon",
+      "category": "files",
+      "fileName": "file-x-02.svg"
+    },
+    {
+      "name": "FileX03Icon",
+      "category": "files",
+      "fileName": "file-x-03.svg"
+    },
+    {
+      "name": "Film01Icon",
+      "category": "media-and-devices",
+      "fileName": "film-01.svg"
+    },
+    {
+      "name": "Film02Icon",
+      "category": "media-and-devices",
+      "fileName": "film-02.svg"
+    },
+    {
+      "name": "Film03Icon",
+      "category": "media-and-devices",
+      "fileName": "film-03.svg"
+    },
+    {
+      "name": "FilterFunnel01Icon",
+      "category": "general",
+      "fileName": "filter-funnel-01.svg"
+    },
+    {
+      "name": "FilterFunnel02Icon",
+      "category": "general",
+      "fileName": "filter-funnel-02.svg"
+    },
+    {
+      "name": "FilterLinesIcon",
+      "category": "general",
+      "fileName": "filter-lines.svg"
+    },
+    {
+      "name": "Fingerprint01Icon",
+      "category": "security",
+      "fileName": "fingerprint-01.svg"
+    },
+    {
+      "name": "Fingerprint02Icon",
+      "category": "security",
+      "fileName": "fingerprint-02.svg"
+    },
+    {
+      "name": "Fingerprint03Icon",
+      "category": "security",
+      "fileName": "fingerprint-03.svg"
+    },
+    {
+      "name": "Fingerprint04Icon",
+      "category": "security",
+      "fileName": "fingerprint-04.svg"
+    },
+    {
+      "name": "Flag01Icon",
+      "category": "maps-and-travel",
+      "fileName": "flag-01.svg"
+    },
+    {
+      "name": "Flag02Icon",
+      "category": "maps-and-travel",
+      "fileName": "flag-02.svg"
+    },
+    {
+      "name": "Flag03Icon",
+      "category": "maps-and-travel",
+      "fileName": "flag-03.svg"
+    },
+    {
+      "name": "Flag04Icon",
+      "category": "maps-and-travel",
+      "fileName": "flag-04.svg"
+    },
+    {
+      "name": "Flag05Icon",
+      "category": "maps-and-travel",
+      "fileName": "flag-05.svg"
+    },
+    {
+      "name": "Flag06Icon",
+      "category": "maps-and-travel",
+      "fileName": "flag-06.svg"
+    },
+    {
+      "name": "FlashIcon",
+      "category": "images",
+      "fileName": "flash.svg"
+    },
+    {
+      "name": "FlashOffIcon",
+      "category": "images",
+      "fileName": "flash-off.svg"
+    },
+    {
+      "name": "FlexAlignBottomIcon",
+      "category": "layout",
+      "fileName": "flex-align-bottom.svg"
+    },
+    {
+      "name": "FlexAlignLeftIcon",
+      "category": "layout",
+      "fileName": "flex-align-left.svg"
+    },
+    {
+      "name": "FlexAlignRightIcon",
+      "category": "layout",
+      "fileName": "flex-align-right.svg"
+    },
+    {
+      "name": "FlexAlignTopIcon",
+      "category": "layout",
+      "fileName": "flex-align-top.svg"
+    },
+    {
+      "name": "FlipBackwardIcon",
+      "category": "arrows",
+      "fileName": "flip-backward.svg"
+    },
+    {
+      "name": "FlipForwardIcon",
+      "category": "arrows",
+      "fileName": "flip-forward.svg"
+    },
+    {
+      "name": "FolderCheckIcon",
+      "category": "files",
+      "fileName": "folder-check.svg"
+    },
+    {
+      "name": "FolderClosedIcon",
+      "category": "files",
+      "fileName": "folder-closed.svg"
+    },
+    {
+      "name": "FolderCodeIcon",
+      "category": "development",
+      "fileName": "folder-code.svg"
+    },
+    {
+      "name": "FolderDownloadIcon",
+      "category": "files",
+      "fileName": "folder-download.svg"
+    },
+    {
+      "name": "FolderIcon",
+      "category": "files",
+      "fileName": "folder.svg"
+    },
+    {
+      "name": "FolderLockIcon",
+      "category": "files",
+      "fileName": "folder-lock.svg"
+    },
+    {
+      "name": "FolderMinusIcon",
+      "category": "files",
+      "fileName": "folder-minus.svg"
+    },
+    {
+      "name": "FolderPlusIcon",
+      "category": "files",
+      "fileName": "folder-plus.svg"
+    },
+    {
+      "name": "FolderQuestionIcon",
+      "category": "files",
+      "fileName": "folder-question.svg"
+    },
+    {
+      "name": "FolderSearchIcon",
+      "category": "files",
+      "fileName": "folder-search.svg"
+    },
+    {
+      "name": "FolderShieldIcon",
+      "category": "security",
+      "fileName": "folder-shield.svg"
+    },
+    {
+      "name": "FolderXIcon",
+      "category": "files",
+      "fileName": "folder-x.svg"
+    },
+    {
+      "name": "FramerIcon",
+      "category": "editor",
+      "fileName": "framer.svg"
+    },
+    {
+      "name": "GamingPad01Icon",
+      "category": "media-and-devices",
+      "fileName": "gaming-pad-01.svg"
+    },
+    {
+      "name": "GamingPad02Icon",
+      "category": "media-and-devices",
+      "fileName": "gaming-pad-02.svg"
+    },
+    {
+      "name": "Gift01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "gift-01.svg"
+    },
+    {
+      "name": "Gift02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "gift-02.svg"
+    },
+    {
+      "name": "GitBranch01Icon",
+      "category": "development",
+      "fileName": "git-branch-01.svg"
+    },
+    {
+      "name": "GitBranch02Icon",
+      "category": "development",
+      "fileName": "git-branch-02.svg"
+    },
+    {
+      "name": "GitCommitIcon",
+      "category": "development",
+      "fileName": "git-commit.svg"
+    },
+    {
+      "name": "GitMergeIcon",
+      "category": "development",
+      "fileName": "git-merge.svg"
+    },
+    {
+      "name": "GitPullRequestIcon",
+      "category": "development",
+      "fileName": "git-pull-request.svg"
+    },
+    {
+      "name": "Glasses01Icon",
+      "category": "education",
+      "fileName": "glasses-01.svg"
+    },
+    {
+      "name": "Glasses02Icon",
+      "category": "education",
+      "fileName": "glasses-02.svg"
+    },
+    {
+      "name": "Globe01EducationIcon",
+      "category": "education",
+      "fileName": "globe-01-education.svg"
+    },
+    {
+      "name": "Globe01Icon",
+      "category": "maps-and-travel",
+      "fileName": "globe-01.svg"
+    },
+    {
+      "name": "Globe02EducationIcon",
+      "category": "education",
+      "fileName": "globe-02-education.svg"
+    },
+    {
+      "name": "Globe02Icon",
+      "category": "maps-and-travel",
+      "fileName": "globe-02.svg"
+    },
+    {
+      "name": "Globe03Icon",
+      "category": "maps-and-travel",
+      "fileName": "globe-03.svg"
+    },
+    {
+      "name": "Globe04Icon",
+      "category": "maps-and-travel",
+      "fileName": "globe-04.svg"
+    },
+    {
+      "name": "Globe05Icon",
+      "category": "maps-and-travel",
+      "fileName": "globe-05.svg"
+    },
+    {
+      "name": "Globe06Icon",
+      "category": "maps-and-travel",
+      "fileName": "globe-06.svg"
+    },
+    {
+      "name": "GoogleChromeIcon",
+      "category": "general",
+      "fileName": "google-chrome.svg"
+    },
+    {
+      "name": "GraduationHat01Icon",
+      "category": "education",
+      "fileName": "graduation-hat-01.svg"
+    },
+    {
+      "name": "GraduationHat02Icon",
+      "category": "education",
+      "fileName": "graduation-hat-02.svg"
+    },
+    {
+      "name": "Grid01Icon",
+      "category": "layout",
+      "fileName": "grid-01.svg"
+    },
+    {
+      "name": "Grid02Icon",
+      "category": "layout",
+      "fileName": "grid-02.svg"
+    },
+    {
+      "name": "Grid03Icon",
+      "category": "layout",
+      "fileName": "grid-03.svg"
+    },
+    {
+      "name": "GridDotsBlankIcon",
+      "category": "layout",
+      "fileName": "grid-dots-blank.svg"
+    },
+    {
+      "name": "GridDotsBottomIcon",
+      "category": "layout",
+      "fileName": "grid-dots-bottom.svg"
+    },
+    {
+      "name": "GridDotsHorizontalCenterIcon",
+      "category": "layout",
+      "fileName": "grid-dots-horizontal-center.svg"
+    },
+    {
+      "name": "GridDotsLeftIcon",
+      "category": "layout",
+      "fileName": "grid-dots-left.svg"
+    },
+    {
+      "name": "GridDotsOuterIcon",
+      "category": "layout",
+      "fileName": "grid-dots-outer.svg"
+    },
+    {
+      "name": "GridDotsRightIcon",
+      "category": "layout",
+      "fileName": "grid-dots-right.svg"
+    },
+    {
+      "name": "GridDotsTopIcon",
+      "category": "layout",
+      "fileName": "grid-dots-top.svg"
+    },
+    {
+      "name": "GridDotsVerticalCenterIcon",
+      "category": "layout",
+      "fileName": "grid-dots-vertical-center.svg"
+    },
+    {
+      "name": "HandIcon",
+      "category": "editor",
+      "fileName": "hand.svg"
+    },
+    {
+      "name": "HardDriveIcon",
+      "category": "media-and-devices",
+      "fileName": "hard-drive.svg"
+    },
+    {
+      "name": "Hash01Icon",
+      "category": "general",
+      "fileName": "hash-01.svg"
+    },
+    {
+      "name": "Hash02Icon",
+      "category": "general",
+      "fileName": "hash-02.svg"
+    },
+    {
+      "name": "Heading01Icon",
+      "category": "editor",
+      "fileName": "heading-01.svg"
+    },
+    {
+      "name": "Heading02Icon",
+      "category": "editor",
+      "fileName": "heading-02.svg"
+    },
+    {
+      "name": "HeadingSquareIcon",
+      "category": "editor",
+      "fileName": "heading-square.svg"
+    },
+    {
+      "name": "Headphones01Icon",
+      "category": "media-and-devices",
+      "fileName": "headphones-01.svg"
+    },
+    {
+      "name": "Headphones02Icon",
+      "category": "media-and-devices",
+      "fileName": "headphones-02.svg"
+    },
+    {
+      "name": "HeartCircleIcon",
+      "category": "general",
+      "fileName": "heart-circle.svg"
+    },
+    {
+      "name": "HeartHandIcon",
+      "category": "general",
+      "fileName": "heart-hand.svg"
+    },
+    {
+      "name": "HeartHexagonIcon",
+      "category": "general",
+      "fileName": "heart-hexagon.svg"
+    },
+    {
+      "name": "HeartIcon",
+      "category": "general",
+      "fileName": "heart.svg"
+    },
+    {
+      "name": "HeartOctagonIcon",
+      "category": "general",
+      "fileName": "heart-octagon.svg"
+    },
+    {
+      "name": "HeartRoundedIcon",
+      "category": "general",
+      "fileName": "heart-rounded.svg"
+    },
+    {
+      "name": "HeartsIcon",
+      "category": "general",
+      "fileName": "hearts.svg"
+    },
+    {
+      "name": "HeartSquareIcon",
+      "category": "general",
+      "fileName": "heart-square.svg"
+    },
+    {
+      "name": "HelpCircleIcon",
+      "category": "general",
+      "fileName": "help-circle.svg"
+    },
+    {
+      "name": "HelpOctagon1Icon",
+      "category": "general",
+      "fileName": "help-octagon-1.svg"
+    },
+    {
+      "name": "HelpOctagonIcon",
+      "category": "general",
+      "fileName": "help-octagon.svg"
+    },
+    {
+      "name": "HelpSquareIcon",
+      "category": "general",
+      "fileName": "help-square.svg"
+    },
+    {
+      "name": "Hexagon01Icon",
+      "category": "shapes",
+      "fileName": "hexagon-01.svg"
+    },
+    {
+      "name": "Hexagon02Icon",
+      "category": "shapes",
+      "fileName": "hexagon-02.svg"
+    },
+    {
+      "name": "Home01Icon",
+      "category": "general",
+      "fileName": "home-01.svg"
+    },
+    {
+      "name": "Home02Icon",
+      "category": "general",
+      "fileName": "home-02.svg"
+    },
+    {
+      "name": "Home03Icon",
+      "category": "general",
+      "fileName": "home-03.svg"
+    },
+    {
+      "name": "Home04Icon",
+      "category": "general",
+      "fileName": "home-04.svg"
+    },
+    {
+      "name": "Home05Icon",
+      "category": "general",
+      "fileName": "home-05.svg"
+    },
+    {
+      "name": "HomeLineIcon",
+      "category": "general",
+      "fileName": "home-line.svg"
+    },
+    {
+      "name": "HomeSmileIcon",
+      "category": "general",
+      "fileName": "home-smile.svg"
+    },
+    {
+      "name": "HorizontalBarChart01Icon",
+      "category": "charts",
+      "fileName": "horizontal-bar-chart-01.svg"
+    },
+    {
+      "name": "HorizontalBarChart02Icon",
+      "category": "charts",
+      "fileName": "horizontal-bar-chart-02.svg"
+    },
+    {
+      "name": "HorizontalBarChart03Icon",
+      "category": "charts",
+      "fileName": "horizontal-bar-chart-03.svg"
+    },
+    {
+      "name": "Hourglass01Icon",
+      "category": "time",
+      "fileName": "hourglass-01.svg"
+    },
+    {
+      "name": "Hourglass02Icon",
+      "category": "time",
+      "fileName": "hourglass-02.svg"
+    },
+    {
+      "name": "Hourglass03Icon",
+      "category": "time",
+      "fileName": "hourglass-03.svg"
+    },
+    {
+      "name": "HugeiconsChessPawnIcon",
+      "category": "charts",
+      "fileName": "hugeicons_chess-pawn.svg"
+    },
+    {
+      "name": "Hurricane01Icon",
+      "category": "weather",
+      "fileName": "hurricane-01.svg"
+    },
+    {
+      "name": "Hurricane02Icon",
+      "category": "weather",
+      "fileName": "hurricane-02.svg"
+    },
+    {
+      "name": "Hurricane03Icon",
+      "category": "weather",
+      "fileName": "hurricane-03.svg"
+    },
+    {
+      "name": "IconovenBrainCircuitSharpIcon",
+      "category": "charts",
+      "fileName": "iconoven_brain-circuit-sharp.svg"
+    },
+    {
+      "name": "Image01Icon",
+      "category": "images",
+      "fileName": "image-01.svg"
+    },
+    {
+      "name": "Image02Icon",
+      "category": "images",
+      "fileName": "image-02.svg"
+    },
+    {
+      "name": "Image03Icon",
+      "category": "images",
+      "fileName": "image-03.svg"
+    },
+    {
+      "name": "Image04Icon",
+      "category": "images",
+      "fileName": "image-04.svg"
+    },
+    {
+      "name": "Image05Icon",
+      "category": "images",
+      "fileName": "image-05.svg"
+    },
+    {
+      "name": "ImageCheckIcon",
+      "category": "images",
+      "fileName": "image-check.svg"
+    },
+    {
+      "name": "ImageDownIcon",
+      "category": "images",
+      "fileName": "image-down.svg"
+    },
+    {
+      "name": "ImageIndentLeftIcon",
+      "category": "editor",
+      "fileName": "image-indent-left.svg"
+    },
+    {
+      "name": "ImageIndentRightIcon",
+      "category": "editor",
+      "fileName": "image-indent-right.svg"
+    },
+    {
+      "name": "ImageLeftIcon",
+      "category": "images",
+      "fileName": "image-left.svg"
+    },
+    {
+      "name": "ImagePlusIcon",
+      "category": "images",
+      "fileName": "image-plus.svg"
+    },
+    {
+      "name": "ImageRightIcon",
+      "category": "images",
+      "fileName": "image-right.svg"
+    },
+    {
+      "name": "ImageUpIcon",
+      "category": "images",
+      "fileName": "image-up.svg"
+    },
+    {
+      "name": "ImageUserCheckIcon",
+      "category": "images",
+      "fileName": "image-user-check.svg"
+    },
+    {
+      "name": "ImageUserDownIcon",
+      "category": "images",
+      "fileName": "image-user-down.svg"
+    },
+    {
+      "name": "ImageUserIcon",
+      "category": "images",
+      "fileName": "image-user.svg"
+    },
+    {
+      "name": "ImageUserLeftIcon",
+      "category": "images",
+      "fileName": "image-user-left.svg"
+    },
+    {
+      "name": "ImageUserPlusIcon",
+      "category": "images",
+      "fileName": "image-user-plus.svg"
+    },
+    {
+      "name": "ImageUserRightIcon",
+      "category": "images",
+      "fileName": "image-user-right.svg"
+    },
+    {
+      "name": "ImageUserUpIcon",
+      "category": "images",
+      "fileName": "image-user-up.svg"
+    },
+    {
+      "name": "ImageUserXIcon",
+      "category": "images",
+      "fileName": "image-user-x.svg"
+    },
+    {
+      "name": "ImageXIcon",
+      "category": "images",
+      "fileName": "image-x.svg"
+    },
+    {
+      "name": "Inbox01Icon",
+      "category": "communication",
+      "fileName": "inbox-01.svg"
+    },
+    {
+      "name": "Inbox02Icon",
+      "category": "communication",
+      "fileName": "inbox-02.svg"
+    },
+    {
+      "name": "InfinityIcon",
+      "category": "arrows",
+      "fileName": "infinity.svg"
+    },
+    {
+      "name": "InfoCircleIcon",
+      "category": "general",
+      "fileName": "info-circle.svg"
+    },
+    {
+      "name": "InfoHexagonIcon",
+      "category": "general",
+      "fileName": "info-hexagon.svg"
+    },
+    {
+      "name": "InfoOctagonIcon",
+      "category": "general",
+      "fileName": "info-octagon.svg"
+    },
+    {
+      "name": "InfoSquareIcon",
+      "category": "general",
+      "fileName": "info-square.svg"
+    },
+    {
+      "name": "IntersectCircleIcon",
+      "category": "layout",
+      "fileName": "intersect-circle.svg"
+    },
+    {
+      "name": "IntersectSquareIcon",
+      "category": "layout",
+      "fileName": "intersect-square.svg"
+    },
+    {
+      "name": "Italic01Icon",
+      "category": "editor",
+      "fileName": "italic-01.svg"
+    },
+    {
+      "name": "Italic02Icon",
+      "category": "editor",
+      "fileName": "italic-02.svg"
+    },
+    {
+      "name": "ItalicSquareIcon",
+      "category": "editor",
+      "fileName": "italic-square.svg"
+    },
+    {
+      "name": "Key01Icon",
+      "category": "security",
+      "fileName": "key-01.svg"
+    },
+    {
+      "name": "Key02Icon",
+      "category": "security",
+      "fileName": "key-02.svg"
+    },
+    {
+      "name": "Keyboard01Icon",
+      "category": "media-and-devices",
+      "fileName": "keyboard-01.svg"
+    },
+    {
+      "name": "Keyboard02Icon",
+      "category": "media-and-devices",
+      "fileName": "keyboard-02.svg"
+    },
+    {
+      "name": "Laptop01Icon",
+      "category": "media-and-devices",
+      "fileName": "laptop-01.svg"
+    },
+    {
+      "name": "Laptop02Icon",
+      "category": "media-and-devices",
+      "fileName": "laptop-02.svg"
+    },
+    {
+      "name": "LayerSingleIcon",
+      "category": "layout",
+      "fileName": "layer-single.svg"
+    },
+    {
+      "name": "LayersThree01Icon",
+      "category": "layout",
+      "fileName": "layers-three-01.svg"
+    },
+    {
+      "name": "LayersThree02Icon",
+      "category": "layout",
+      "fileName": "layers-three-02.svg"
+    },
+    {
+      "name": "LayersTwo01Icon",
+      "category": "layout",
+      "fileName": "layers-two-01.svg"
+    },
+    {
+      "name": "LayersTwo02Icon",
+      "category": "layout",
+      "fileName": "layers-two-02.svg"
+    },
+    {
+      "name": "LayoutAlt01Icon",
+      "category": "layout",
+      "fileName": "layout-alt-01.svg"
+    },
+    {
+      "name": "LayoutAlt02Icon",
+      "category": "layout",
+      "fileName": "layout-alt-02.svg"
+    },
+    {
+      "name": "LayoutAlt03Icon",
+      "category": "layout",
+      "fileName": "layout-alt-03.svg"
+    },
+    {
+      "name": "LayoutAlt04Icon",
+      "category": "layout",
+      "fileName": "layout-alt-04.svg"
+    },
+    {
+      "name": "LayoutBottomIcon",
+      "category": "layout",
+      "fileName": "layout-bottom.svg"
+    },
+    {
+      "name": "LayoutGrid01Icon",
+      "category": "layout",
+      "fileName": "layout-grid-01.svg"
+    },
+    {
+      "name": "LayoutGrid02Icon",
+      "category": "layout",
+      "fileName": "layout-grid-02.svg"
+    },
+    {
+      "name": "LayoutLeftIcon",
+      "category": "layout",
+      "fileName": "layout-left.svg"
+    },
+    {
+      "name": "LayoutRightIcon",
+      "category": "layout",
+      "fileName": "layout-right.svg"
+    },
+    {
+      "name": "LayoutTopIcon",
+      "category": "layout",
+      "fileName": "layout-top.svg"
+    },
+    {
+      "name": "LeftIndent01Icon",
+      "category": "editor",
+      "fileName": "left-indent-01.svg"
+    },
+    {
+      "name": "LeftIndent02Icon",
+      "category": "editor",
+      "fileName": "left-indent-02.svg"
+    },
+    {
+      "name": "LetterSpacing01Icon",
+      "category": "editor",
+      "fileName": "letter-spacing-01.svg"
+    },
+    {
+      "name": "LetterSpacing02Icon",
+      "category": "editor",
+      "fileName": "letter-spacing-02.svg"
+    },
+    {
+      "name": "LifeBuoy01Icon",
+      "category": "general",
+      "fileName": "life-buoy-01.svg"
+    },
+    {
+      "name": "LifeBuoy02Icon",
+      "category": "general",
+      "fileName": "life-buoy-02.svg"
+    },
+    {
+      "name": "Lightbulb01Icon",
+      "category": "media-and-devices",
+      "fileName": "lightbulb-01.svg"
+    },
+    {
+      "name": "Lightbulb02Icon",
+      "category": "media-and-devices",
+      "fileName": "lightbulb-02.svg"
+    },
+    {
+      "name": "Lightbulb03Icon",
+      "category": "media-and-devices",
+      "fileName": "lightbulb-03.svg"
+    },
+    {
+      "name": "Lightbulb04Icon",
+      "category": "media-and-devices",
+      "fileName": "lightbulb-04.svg"
+    },
+    {
+      "name": "Lightbulb05Icon",
+      "category": "media-and-devices",
+      "fileName": "lightbulb-05.svg"
+    },
+    {
+      "name": "Lightning01Icon",
+      "category": "weather",
+      "fileName": "lightning-01.svg"
+    },
+    {
+      "name": "Lightning02Icon",
+      "category": "weather",
+      "fileName": "lightning-02.svg"
+    },
+    {
+      "name": "LineChartDown01Icon",
+      "category": "charts",
+      "fileName": "line-chart-down-01.svg"
+    },
+    {
+      "name": "LineChartDown02Icon",
+      "category": "charts",
+      "fileName": "line-chart-down-02.svg"
+    },
+    {
+      "name": "LineChartDown03Icon",
+      "category": "charts",
+      "fileName": "line-chart-down-03.svg"
+    },
+    {
+      "name": "LineChartDown04Icon",
+      "category": "charts",
+      "fileName": "line-chart-down-04.svg"
+    },
+    {
+      "name": "LineChartDown05Icon",
+      "category": "charts",
+      "fileName": "line-chart-down-05.svg"
+    },
+    {
+      "name": "LineChartUp01Icon",
+      "category": "charts",
+      "fileName": "line-chart-up-01.svg"
+    },
+    {
+      "name": "LineChartUp02Icon",
+      "category": "charts",
+      "fileName": "line-chart-up-02.svg"
+    },
+    {
+      "name": "LineChartUp03Icon",
+      "category": "charts",
+      "fileName": "line-chart-up-03.svg"
+    },
+    {
+      "name": "LineChartUp04Icon",
+      "category": "charts",
+      "fileName": "line-chart-up-04.svg"
+    },
+    {
+      "name": "LineChartUp05Icon",
+      "category": "charts",
+      "fileName": "line-chart-up-05.svg"
+    },
+    {
+      "name": "LineHeightIcon",
+      "category": "editor",
+      "fileName": "line-height.svg"
+    },
+    {
+      "name": "Link01Icon",
+      "category": "general",
+      "fileName": "link-01.svg"
+    },
+    {
+      "name": "Link02Icon",
+      "category": "general",
+      "fileName": "link-02.svg"
+    },
+    {
+      "name": "Link03Icon",
+      "category": "general",
+      "fileName": "link-03.svg"
+    },
+    {
+      "name": "Link04Icon",
+      "category": "general",
+      "fileName": "link-04.svg"
+    },
+    {
+      "name": "Link05Icon",
+      "category": "general",
+      "fileName": "link-05.svg"
+    },
+    {
+      "name": "LinkBroken01Icon",
+      "category": "general",
+      "fileName": "link-broken-01.svg"
+    },
+    {
+      "name": "LinkBroken02Icon",
+      "category": "general",
+      "fileName": "link-broken-02.svg"
+    },
+    {
+      "name": "LinkExternal01Icon",
+      "category": "general",
+      "fileName": "link-external-01.svg"
+    },
+    {
+      "name": "LinkExternal02Icon",
+      "category": "general",
+      "fileName": "link-external-02.svg"
+    },
+    {
+      "name": "ListIcon",
+      "category": "layout",
+      "fileName": "list.svg"
+    },
+    {
+      "name": "Loading01Icon",
+      "category": "general",
+      "fileName": "loading-01.svg"
+    },
+    {
+      "name": "Loading02Icon",
+      "category": "general",
+      "fileName": "loading-02.svg"
+    },
+    {
+      "name": "Loading03Icon",
+      "category": "general",
+      "fileName": "loading-03.svg"
+    },
+    {
+      "name": "Lock01Icon",
+      "category": "security",
+      "fileName": "lock-01.svg"
+    },
+    {
+      "name": "Lock02Icon",
+      "category": "security",
+      "fileName": "lock-02.svg"
+    },
+    {
+      "name": "Lock03Icon",
+      "category": "security",
+      "fileName": "lock-03.svg"
+    },
+    {
+      "name": "Lock04Icon",
+      "category": "security",
+      "fileName": "lock-04.svg"
+    },
+    {
+      "name": "LockKeyholeCircleIcon",
+      "category": "security",
+      "fileName": "lock-keyhole-circle.svg"
+    },
+    {
+      "name": "LockKeyholeSquareIcon",
+      "category": "security",
+      "fileName": "lock-keyhole-square.svg"
+    },
+    {
+      "name": "LockUnlocked01Icon",
+      "category": "security",
+      "fileName": "lock-unlocked-01.svg"
+    },
+    {
+      "name": "LockUnlocked02Icon",
+      "category": "security",
+      "fileName": "lock-unlocked-02.svg"
+    },
+    {
+      "name": "LockUnlocked03Icon",
+      "category": "security",
+      "fileName": "lock-unlocked-03.svg"
+    },
+    {
+      "name": "LockUnlocked04Icon",
+      "category": "security",
+      "fileName": "lock-unlocked-04.svg"
+    },
+    {
+      "name": "LogIn01Icon",
+      "category": "general",
+      "fileName": "log-in-01.svg"
+    },
+    {
+      "name": "LogIn02Icon",
+      "category": "general",
+      "fileName": "log-in-02.svg"
+    },
+    {
+      "name": "LogIn03Icon",
+      "category": "general",
+      "fileName": "log-in-03.svg"
+    },
+    {
+      "name": "LogIn04Icon",
+      "category": "general",
+      "fileName": "log-in-04.svg"
+    },
+    {
+      "name": "LogOut01Icon",
+      "category": "general",
+      "fileName": "log-out-01.svg"
+    },
+    {
+      "name": "LogOut02Icon",
+      "category": "general",
+      "fileName": "log-out-02.svg"
+    },
+    {
+      "name": "LogOut03Icon",
+      "category": "general",
+      "fileName": "log-out-03.svg"
+    },
+    {
+      "name": "LogOut04Icon",
+      "category": "general",
+      "fileName": "log-out-04.svg"
+    },
+    {
+      "name": "Luggage01Icon",
+      "category": "maps-and-travel",
+      "fileName": "luggage-01.svg"
+    },
+    {
+      "name": "Luggage02Icon",
+      "category": "maps-and-travel",
+      "fileName": "luggage-02.svg"
+    },
+    {
+      "name": "Luggage03Icon",
+      "category": "maps-and-travel",
+      "fileName": "luggage-03.svg"
+    },
+    {
+      "name": "MagicWand01Icon",
+      "category": "editor",
+      "fileName": "magic-wand-01.svg"
+    },
+    {
+      "name": "MagicWand02Icon",
+      "category": "editor",
+      "fileName": "magic-wand-02.svg"
+    },
+    {
+      "name": "Mail01Icon",
+      "category": "communication",
+      "fileName": "mail-01.svg"
+    },
+    {
+      "name": "Mail02Icon",
+      "category": "communication",
+      "fileName": "mail-02.svg"
+    },
+    {
+      "name": "Mail03Icon",
+      "category": "communication",
+      "fileName": "mail-03.svg"
+    },
+    {
+      "name": "Mail04Icon",
+      "category": "communication",
+      "fileName": "mail-04.svg"
+    },
+    {
+      "name": "Mail05Icon",
+      "category": "communication",
+      "fileName": "mail-05.svg"
+    },
+    {
+      "name": "Map01Icon",
+      "category": "maps-and-travel",
+      "fileName": "map-01.svg"
+    },
+    {
+      "name": "Map02Icon",
+      "category": "maps-and-travel",
+      "fileName": "map-02.svg"
+    },
+    {
+      "name": "MarkerPin01Icon",
+      "category": "maps-and-travel",
+      "fileName": "marker-pin-01.svg"
+    },
+    {
+      "name": "MarkerPin02Icon",
+      "category": "maps-and-travel",
+      "fileName": "marker-pin-02.svg"
+    },
+    {
+      "name": "MarkerPin03Icon",
+      "category": "maps-and-travel",
+      "fileName": "marker-pin-03.svg"
+    },
+    {
+      "name": "MarkerPin04Icon",
+      "category": "maps-and-travel",
+      "fileName": "marker-pin-04.svg"
+    },
+    {
+      "name": "MarkerPin05Icon",
+      "category": "maps-and-travel",
+      "fileName": "marker-pin-05.svg"
+    },
+    {
+      "name": "MarkerPin06Icon",
+      "category": "maps-and-travel",
+      "fileName": "marker-pin-06.svg"
+    },
+    {
+      "name": "MarkIcon",
+      "category": "maps-and-travel",
+      "fileName": "mark.svg"
+    },
+    {
+      "name": "Maximize01Icon",
+      "category": "layout",
+      "fileName": "maximize-01.svg"
+    },
+    {
+      "name": "Maximize02Icon",
+      "category": "layout",
+      "fileName": "maximize-02.svg"
+    },
+    {
+      "name": "MedicalCircleIcon",
+      "category": "general",
+      "fileName": "medical-circle.svg"
+    },
+    {
+      "name": "MedicalCrossIcon",
+      "category": "general",
+      "fileName": "medical-cross.svg"
+    },
+    {
+      "name": "MedicalSquareIcon",
+      "category": "general",
+      "fileName": "medical-square.svg"
+    },
+    {
+      "name": "Menu01Icon",
+      "category": "general",
+      "fileName": "menu-01.svg"
+    },
+    {
+      "name": "Menu02Icon",
+      "category": "general",
+      "fileName": "menu-02.svg"
+    },
+    {
+      "name": "Menu03Icon",
+      "category": "general",
+      "fileName": "menu-03.svg"
+    },
+    {
+      "name": "Menu04Icon",
+      "category": "general",
+      "fileName": "menu-04.svg"
+    },
+    {
+      "name": "Menu05Icon",
+      "category": "general",
+      "fileName": "menu-05.svg"
+    },
+    {
+      "name": "MessageAlertCircleIcon",
+      "category": "communication",
+      "fileName": "message-alert-circle.svg"
+    },
+    {
+      "name": "MessageAlertSquareIcon",
+      "category": "communication",
+      "fileName": "message-alert-square.svg"
+    },
+    {
+      "name": "MessageChatCircleIcon",
+      "category": "communication",
+      "fileName": "message-chat-circle.svg"
+    },
+    {
+      "name": "MessageChatSquareIcon",
+      "category": "communication",
+      "fileName": "message-chat-square.svg"
+    },
+    {
+      "name": "MessageCheckCircleIcon",
+      "category": "communication",
+      "fileName": "message-check-circle.svg"
+    },
+    {
+      "name": "MessageCheckSquareIcon",
+      "category": "communication",
+      "fileName": "message-check-square.svg"
+    },
+    {
+      "name": "MessageCircle01Icon",
+      "category": "communication",
+      "fileName": "message-circle-01.svg"
+    },
+    {
+      "name": "MessageCircle02Icon",
+      "category": "communication",
+      "fileName": "message-circle-02.svg"
+    },
+    {
+      "name": "MessageDotsCircleIcon",
+      "category": "communication",
+      "fileName": "message-dots-circle.svg"
+    },
+    {
+      "name": "MessageDotsSquareIcon",
+      "category": "communication",
+      "fileName": "message-dots-square.svg"
+    },
+    {
+      "name": "MessageHeartCircleIcon",
+      "category": "communication",
+      "fileName": "message-heart-circle.svg"
+    },
+    {
+      "name": "MessageHeartSquareIcon",
+      "category": "communication",
+      "fileName": "message-heart-square.svg"
+    },
+    {
+      "name": "MessageNotificationCircleIcon",
+      "category": "communication",
+      "fileName": "message-notification-circle.svg"
+    },
+    {
+      "name": "MessageNotificationSquareIcon",
+      "category": "communication",
+      "fileName": "message-notification-square.svg"
+    },
+    {
+      "name": "MessagePlusCircleIcon",
+      "category": "communication",
+      "fileName": "message-plus-circle.svg"
+    },
+    {
+      "name": "MessagePlusSquareIcon",
+      "category": "communication",
+      "fileName": "message-plus-square.svg"
+    },
+    {
+      "name": "MessageQuestionCircleIcon",
+      "category": "communication",
+      "fileName": "message-question-circle.svg"
+    },
+    {
+      "name": "MessageQuestionSquareIcon",
+      "category": "communication",
+      "fileName": "message-question-square.svg"
+    },
+    {
+      "name": "MessageSmileCircleIcon",
+      "category": "communication",
+      "fileName": "message-smile-circle.svg"
+    },
+    {
+      "name": "MessageSmileSquareIcon",
+      "category": "communication",
+      "fileName": "message-smile-square.svg"
+    },
+    {
+      "name": "MessageSquare01Icon",
+      "category": "communication",
+      "fileName": "message-square-01.svg"
+    },
+    {
+      "name": "MessageSquare02Icon",
+      "category": "communication",
+      "fileName": "message-square-02.svg"
+    },
+    {
+      "name": "MessageTextCircle01Icon",
+      "category": "communication",
+      "fileName": "message-text-circle-01.svg"
+    },
+    {
+      "name": "MessageTextCircle02Icon",
+      "category": "communication",
+      "fileName": "message-text-circle-02.svg"
+    },
+    {
+      "name": "MessageTextSquare01Icon",
+      "category": "communication",
+      "fileName": "message-text-square-01.svg"
+    },
+    {
+      "name": "MessageTextSquare02Icon",
+      "category": "communication",
+      "fileName": "message-text-square-02.svg"
+    },
+    {
+      "name": "MessageXCircleIcon",
+      "category": "communication",
+      "fileName": "message-x-circle.svg"
+    },
+    {
+      "name": "MessageXSquareIcon",
+      "category": "communication",
+      "fileName": "message-x-square.svg"
+    },
+    {
+      "name": "Microphone01Icon",
+      "category": "media-and-devices",
+      "fileName": "microphone-01.svg"
+    },
+    {
+      "name": "Microphone02Icon",
+      "category": "media-and-devices",
+      "fileName": "microphone-02.svg"
+    },
+    {
+      "name": "MicrophoneOff01Icon",
+      "category": "media-and-devices",
+      "fileName": "microphone-off-01.svg"
+    },
+    {
+      "name": "MicrophoneOff02Icon",
+      "category": "media-and-devices",
+      "fileName": "microphone-off-02.svg"
+    },
+    {
+      "name": "MicroscopeIcon",
+      "category": "education",
+      "fileName": "microscope.svg"
+    },
+    {
+      "name": "Minimize01Icon",
+      "category": "layout",
+      "fileName": "minimize-01.svg"
+    },
+    {
+      "name": "Minimize02Icon",
+      "category": "layout",
+      "fileName": "minimize-02.svg"
+    },
+    {
+      "name": "MinusCircleIcon",
+      "category": "general",
+      "fileName": "minus-circle.svg"
+    },
+    {
+      "name": "MinusIcon",
+      "category": "general",
+      "fileName": "minus.svg"
+    },
+    {
+      "name": "MinusSquareIcon",
+      "category": "general",
+      "fileName": "minus-square.svg"
+    },
+    {
+      "name": "Modem01Icon",
+      "category": "media-and-devices",
+      "fileName": "modem-01.svg"
+    },
+    {
+      "name": "Modem02Icon",
+      "category": "media-and-devices",
+      "fileName": "modem-02.svg"
+    },
+    {
+      "name": "Monitor01Icon",
+      "category": "media-and-devices",
+      "fileName": "monitor-01.svg"
+    },
+    {
+      "name": "Monitor02Icon",
+      "category": "media-and-devices",
+      "fileName": "monitor-02.svg"
+    },
+    {
+      "name": "Monitor03Icon",
+      "category": "media-and-devices",
+      "fileName": "monitor-03.svg"
+    },
+    {
+      "name": "Monitor04Icon",
+      "category": "media-and-devices",
+      "fileName": "monitor-04.svg"
+    },
+    {
+      "name": "Monitor05Icon",
+      "category": "media-and-devices",
+      "fileName": "monitor-05.svg"
+    },
+    {
+      "name": "Moon01Icon",
+      "category": "weather",
+      "fileName": "moon-01.svg"
+    },
+    {
+      "name": "Moon02Icon",
+      "category": "weather",
+      "fileName": "moon-02.svg"
+    },
+    {
+      "name": "MoonEclipseIcon",
+      "category": "weather",
+      "fileName": "moon-eclipse.svg"
+    },
+    {
+      "name": "MoonStarIcon",
+      "category": "weather",
+      "fileName": "moon-star.svg"
+    },
+    {
+      "name": "MouseIcon",
+      "category": "media-and-devices",
+      "fileName": "mouse.svg"
+    },
+    {
+      "name": "MoveIcon",
+      "category": "editor",
+      "fileName": "move.svg"
+    },
+    {
+      "name": "MusicNote01Icon",
+      "category": "media-and-devices",
+      "fileName": "music-note-01.svg"
+    },
+    {
+      "name": "MusicNote02Icon",
+      "category": "media-and-devices",
+      "fileName": "music-note-02.svg"
+    },
+    {
+      "name": "MusicNotePlusIcon",
+      "category": "media-and-devices",
+      "fileName": "music-note-plus.svg"
+    },
+    {
+      "name": "NavigationPointer01Icon",
+      "category": "maps-and-travel",
+      "fileName": "navigation-pointer-01.svg"
+    },
+    {
+      "name": "NavigationPointer02Icon",
+      "category": "maps-and-travel",
+      "fileName": "navigation-pointer-02.svg"
+    },
+    {
+      "name": "NavigationPointerOff01Icon",
+      "category": "maps-and-travel",
+      "fileName": "navigation-pointer-off-01.svg"
+    },
+    {
+      "name": "NavigationPointerOff02Icon",
+      "category": "maps-and-travel",
+      "fileName": "navigation-pointer-off-02.svg"
+    },
+    {
+      "name": "NotificationBoxIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "notification-box.svg"
+    },
+    {
+      "name": "NotificationMessageIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "notification-message.svg"
+    },
+    {
+      "name": "NotificationTextIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "notification-text.svg"
+    },
+    {
+      "name": "OctagonIcon",
+      "category": "shapes",
+      "fileName": "octagon.svg"
+    },
+    {
+      "name": "PackageCheckIcon",
+      "category": "development",
+      "fileName": "package-check.svg"
+    },
+    {
+      "name": "PackageIcon",
+      "category": "development",
+      "fileName": "package.svg"
+    },
+    {
+      "name": "PackageMinusIcon",
+      "category": "development",
+      "fileName": "package-minus.svg"
+    },
+    {
+      "name": "PackagePlusIcon",
+      "category": "development",
+      "fileName": "package-plus.svg"
+    },
+    {
+      "name": "PackageSearchIcon",
+      "category": "development",
+      "fileName": "package-search.svg"
+    },
+    {
+      "name": "PackageXIcon",
+      "category": "development",
+      "fileName": "package-x.svg"
+    },
+    {
+      "name": "PaintIcon",
+      "category": "editor",
+      "fileName": "paint.svg"
+    },
+    {
+      "name": "PaintPourIcon",
+      "category": "editor",
+      "fileName": "paint-pour.svg"
+    },
+    {
+      "name": "PaletteIcon",
+      "category": "editor",
+      "fileName": "palette.svg"
+    },
+    {
+      "name": "PaperclipIcon",
+      "category": "files",
+      "fileName": "paperclip.svg"
+    },
+    {
+      "name": "ParagraphSpacingIcon",
+      "category": "editor",
+      "fileName": "paragraph-spacing.svg"
+    },
+    {
+      "name": "ParagraphWrapIcon",
+      "category": "editor",
+      "fileName": "paragraph-wrap.svg"
+    },
+    {
+      "name": "PasscodeIcon",
+      "category": "security",
+      "fileName": "passcode.svg"
+    },
+    {
+      "name": "PasscodeLockIcon",
+      "category": "security",
+      "fileName": "passcode-lock.svg"
+    },
+    {
+      "name": "PassportIcon",
+      "category": "maps-and-travel",
+      "fileName": "passport.svg"
+    },
+    {
+      "name": "PauseCircleIcon",
+      "category": "media-and-devices",
+      "fileName": "pause-circle.svg"
+    },
+    {
+      "name": "PauseSquareIcon",
+      "category": "media-and-devices",
+      "fileName": "pause-square.svg"
+    },
+    {
+      "name": "Pencil01Icon",
+      "category": "editor",
+      "fileName": "pencil-01.svg"
+    },
+    {
+      "name": "Pencil02Icon",
+      "category": "editor",
+      "fileName": "pencil-02.svg"
+    },
+    {
+      "name": "PencilLineIcon",
+      "category": "editor",
+      "fileName": "pencil-line.svg"
+    },
+    {
+      "name": "PentagonIcon",
+      "category": "shapes",
+      "fileName": "pentagon.svg"
+    },
+    {
+      "name": "PenTool01Icon",
+      "category": "editor",
+      "fileName": "pen-tool-01.svg"
+    },
+    {
+      "name": "PenTool02Icon",
+      "category": "editor",
+      "fileName": "pen-tool-02.svg"
+    },
+    {
+      "name": "PenToolMinusIcon",
+      "category": "editor",
+      "fileName": "pen-tool-minus.svg"
+    },
+    {
+      "name": "PenToolPlusIcon",
+      "category": "editor",
+      "fileName": "pen-tool-plus.svg"
+    },
+    {
+      "name": "Percent01Icon",
+      "category": "general",
+      "fileName": "percent-01.svg"
+    },
+    {
+      "name": "Percent02Icon",
+      "category": "general",
+      "fileName": "percent-02.svg"
+    },
+    {
+      "name": "Percent03Icon",
+      "category": "general",
+      "fileName": "percent-03.svg"
+    },
+    {
+      "name": "Perspective01Icon",
+      "category": "editor",
+      "fileName": "perspective-01.svg"
+    },
+    {
+      "name": "Perspective02Icon",
+      "category": "editor",
+      "fileName": "perspective-02.svg"
+    },
+    {
+      "name": "Phone01Icon",
+      "category": "media-and-devices",
+      "fileName": "phone-01.svg"
+    },
+    {
+      "name": "Phone02Icon",
+      "category": "media-and-devices",
+      "fileName": "phone-02.svg"
+    },
+    {
+      "name": "PhoneCall01Icon",
+      "category": "communication",
+      "fileName": "phone-call-01.svg"
+    },
+    {
+      "name": "PhoneCall02Icon",
+      "category": "communication",
+      "fileName": "phone-call-02.svg"
+    },
+    {
+      "name": "PhoneHangUpIcon",
+      "category": "communication",
+      "fileName": "phone-hang-up.svg"
+    },
+    {
+      "name": "PhoneIcon",
+      "category": "communication",
+      "fileName": "phone.svg"
+    },
+    {
+      "name": "PhoneIncoming01Icon",
+      "category": "communication",
+      "fileName": "phone-incoming-01.svg"
+    },
+    {
+      "name": "PhoneIncoming02Icon",
+      "category": "communication",
+      "fileName": "phone-incoming-02.svg"
+    },
+    {
+      "name": "PhoneOutgoing01Icon",
+      "category": "communication",
+      "fileName": "phone-outgoing-01.svg"
+    },
+    {
+      "name": "PhoneOutgoing02Icon",
+      "category": "communication",
+      "fileName": "phone-outgoing-02.svg"
+    },
+    {
+      "name": "PhonePauseIcon",
+      "category": "communication",
+      "fileName": "phone-pause.svg"
+    },
+    {
+      "name": "PhonePlusIcon",
+      "category": "communication",
+      "fileName": "phone-plus.svg"
+    },
+    {
+      "name": "PhoneXIcon",
+      "category": "communication",
+      "fileName": "phone-x.svg"
+    },
+    {
+      "name": "PieChart01Icon",
+      "category": "charts",
+      "fileName": "pie-chart-01.svg"
+    },
+    {
+      "name": "PieChart02Icon",
+      "category": "charts",
+      "fileName": "pie-chart-02.svg"
+    },
+    {
+      "name": "PieChart03Icon",
+      "category": "charts",
+      "fileName": "pie-chart-03.svg"
+    },
+    {
+      "name": "PieChart04Icon",
+      "category": "charts",
+      "fileName": "pie-chart-04.svg"
+    },
+    {
+      "name": "PiggyBank01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "piggy-bank-01.svg"
+    },
+    {
+      "name": "PiggyBank02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "piggy-bank-02.svg"
+    },
+    {
+      "name": "Pilcrow01Icon",
+      "category": "editor",
+      "fileName": "pilcrow-01.svg"
+    },
+    {
+      "name": "Pilcrow02Icon",
+      "category": "editor",
+      "fileName": "pilcrow-02.svg"
+    },
+    {
+      "name": "PilcrowSquareIcon",
+      "category": "editor",
+      "fileName": "pilcrow-square.svg"
+    },
+    {
+      "name": "Pin01Icon",
+      "category": "general",
+      "fileName": "pin-01.svg"
+    },
+    {
+      "name": "Pin02Icon",
+      "category": "general",
+      "fileName": "pin-02.svg"
+    },
+    {
+      "name": "PlaceholderIcon",
+      "category": "general",
+      "fileName": "placeholder.svg"
+    },
+    {
+      "name": "PlaneIcon",
+      "category": "maps-and-travel",
+      "fileName": "plane.svg"
+    },
+    {
+      "name": "PlayCircleIcon",
+      "category": "media-and-devices",
+      "fileName": "play-circle.svg"
+    },
+    {
+      "name": "PlayIcon",
+      "category": "media-and-devices",
+      "fileName": "play.svg"
+    },
+    {
+      "name": "PlaySquareIcon",
+      "category": "media-and-devices",
+      "fileName": "play-square.svg"
+    },
+    {
+      "name": "PlusCircleIcon",
+      "category": "general",
+      "fileName": "plus-circle.svg"
+    },
+    {
+      "name": "PlusIcon",
+      "category": "general",
+      "fileName": "plus.svg"
+    },
+    {
+      "name": "PlusSquareIcon",
+      "category": "general",
+      "fileName": "plus-square.svg"
+    },
+    {
+      "name": "PodcastIcon",
+      "category": "media-and-devices",
+      "fileName": "podcast.svg"
+    },
+    {
+      "name": "Power01Icon",
+      "category": "media-and-devices",
+      "fileName": "power-01.svg"
+    },
+    {
+      "name": "Power02Icon",
+      "category": "media-and-devices",
+      "fileName": "power-02.svg"
+    },
+    {
+      "name": "Power03Icon",
+      "category": "media-and-devices",
+      "fileName": "power-03.svg"
+    },
+    {
+      "name": "PresentationChart01Icon",
+      "category": "charts",
+      "fileName": "presentation-chart-01.svg"
+    },
+    {
+      "name": "PresentationChart02Icon",
+      "category": "charts",
+      "fileName": "presentation-chart-02.svg"
+    },
+    {
+      "name": "PresentationChart03Icon",
+      "category": "charts",
+      "fileName": "presentation-chart-03.svg"
+    },
+    {
+      "name": "PrinterIcon",
+      "category": "media-and-devices",
+      "fileName": "printer.svg"
+    },
+    {
+      "name": "PuzzlePiece01Icon",
+      "category": "development",
+      "fileName": "puzzle-piece-01.svg"
+    },
+    {
+      "name": "PuzzlePiece02Icon",
+      "category": "development",
+      "fileName": "puzzle-piece-02.svg"
+    },
+    {
+      "name": "QrCode01Icon",
+      "category": "development",
+      "fileName": "qr-code-01.svg"
+    },
+    {
+      "name": "QrCode02Icon",
+      "category": "development",
+      "fileName": "qr-code-02.svg"
+    },
+    {
+      "name": "ReceiptCheckIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "receipt-check.svg"
+    },
+    {
+      "name": "ReceiptIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "receipt.svg"
+    },
+    {
+      "name": "Recording01Icon",
+      "category": "media-and-devices",
+      "fileName": "recording-01.svg"
+    },
+    {
+      "name": "Recording02Icon",
+      "category": "media-and-devices",
+      "fileName": "recording-02.svg"
+    },
+    {
+      "name": "Recording03Icon",
+      "category": "media-and-devices",
+      "fileName": "recording-03.svg"
+    },
+    {
+      "name": "Reflect01Icon",
+      "category": "editor",
+      "fileName": "reflect-01.svg"
+    },
+    {
+      "name": "Reflect02Icon",
+      "category": "editor",
+      "fileName": "reflect-02.svg"
+    },
+    {
+      "name": "RefreshCcw01Icon",
+      "category": "arrows",
+      "fileName": "refresh-ccw-01.svg"
+    },
+    {
+      "name": "RefreshCcw02Icon",
+      "category": "arrows",
+      "fileName": "refresh-ccw-02.svg"
+    },
+    {
+      "name": "RefreshCcw03Icon",
+      "category": "arrows",
+      "fileName": "refresh-ccw-03.svg"
+    },
+    {
+      "name": "RefreshCcw04Icon",
+      "category": "arrows",
+      "fileName": "refresh-ccw-04.svg"
+    },
+    {
+      "name": "RefreshCcw05Icon",
+      "category": "arrows",
+      "fileName": "refresh-ccw-05.svg"
+    },
+    {
+      "name": "RefreshCw01Icon",
+      "category": "arrows",
+      "fileName": "refresh-cw-01.svg"
+    },
+    {
+      "name": "RefreshCw02Icon",
+      "category": "arrows",
+      "fileName": "refresh-cw-02.svg"
+    },
+    {
+      "name": "RefreshCw03Icon",
+      "category": "arrows",
+      "fileName": "refresh-cw-03.svg"
+    },
+    {
+      "name": "RefreshCw04Icon",
+      "category": "arrows",
+      "fileName": "refresh-cw-04.svg"
+    },
+    {
+      "name": "RefreshCw05Icon",
+      "category": "arrows",
+      "fileName": "refresh-cw-05.svg"
+    },
+    {
+      "name": "Repeat01Icon",
+      "category": "media-and-devices",
+      "fileName": "repeat-01.svg"
+    },
+    {
+      "name": "Repeat02Icon",
+      "category": "media-and-devices",
+      "fileName": "repeat-02.svg"
+    },
+    {
+      "name": "Repeat03Icon",
+      "category": "media-and-devices",
+      "fileName": "repeat-03.svg"
+    },
+    {
+      "name": "Repeat04Icon",
+      "category": "media-and-devices",
+      "fileName": "repeat-04.svg"
+    },
+    {
+      "name": "ReverseLeftIcon",
+      "category": "arrows",
+      "fileName": "reverse-left.svg"
+    },
+    {
+      "name": "ReverseRightIcon",
+      "category": "arrows",
+      "fileName": "reverse-right.svg"
+    },
+    {
+      "name": "RightIndent01Icon",
+      "category": "editor",
+      "fileName": "right-indent-01.svg"
+    },
+    {
+      "name": "RightIndent02Icon",
+      "category": "editor",
+      "fileName": "right-indent-02.svg"
+    },
+    {
+      "name": "Rocket01Icon",
+      "category": "maps-and-travel",
+      "fileName": "rocket-01.svg"
+    },
+    {
+      "name": "Rocket02Icon",
+      "category": "maps-and-travel",
+      "fileName": "rocket-02.svg"
+    },
+    {
+      "name": "RollerBrushIcon",
+      "category": "editor",
+      "fileName": "roller-brush.svg"
+    },
+    {
+      "name": "RouteIcon",
+      "category": "maps-and-travel",
+      "fileName": "route.svg"
+    },
+    {
+      "name": "Rows01Icon",
+      "category": "layout",
+      "fileName": "rows-01.svg"
+    },
+    {
+      "name": "Rows02Icon",
+      "category": "layout",
+      "fileName": "rows-02.svg"
+    },
+    {
+      "name": "Rows03Icon",
+      "category": "layout",
+      "fileName": "rows-03.svg"
+    },
+    {
+      "name": "Rss01Icon",
+      "category": "media-and-devices",
+      "fileName": "rss-01.svg"
+    },
+    {
+      "name": "Rss02Icon",
+      "category": "media-and-devices",
+      "fileName": "rss-02.svg"
+    },
+    {
+      "name": "RulerIcon",
+      "category": "education",
+      "fileName": "ruler.svg"
+    },
+    {
+      "name": "SafeIcon",
+      "category": "finance-and-ecommerce",
+      "fileName": "safe.svg"
+    },
+    {
+      "name": "Sale01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "sale-01.svg"
+    },
+    {
+      "name": "Sale02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "sale-02.svg"
+    },
+    {
+      "name": "Sale03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "sale-03.svg"
+    },
+    {
+      "name": "Sale04Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "sale-04.svg"
+    },
+    {
+      "name": "Save01Icon",
+      "category": "general",
+      "fileName": "save-01.svg"
+    },
+    {
+      "name": "Save02Icon",
+      "category": "general",
+      "fileName": "save-02.svg"
+    },
+    {
+      "name": "Save03Icon",
+      "category": "general",
+      "fileName": "save-03.svg"
+    },
+    {
+      "name": "Scale01Icon",
+      "category": "editor",
+      "fileName": "scale-01.svg"
+    },
+    {
+      "name": "Scale02Icon",
+      "category": "editor",
+      "fileName": "scale-02.svg"
+    },
+    {
+      "name": "Scale03Icon",
+      "category": "editor",
+      "fileName": "scale-03.svg"
+    },
+    {
+      "name": "Scales01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "scales-01.svg"
+    },
+    {
+      "name": "Scales02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "scales-02.svg"
+    },
+    {
+      "name": "ScanIcon",
+      "category": "security",
+      "fileName": "scan.svg"
+    },
+    {
+      "name": "Scissors01Icon",
+      "category": "editor",
+      "fileName": "scissors-01.svg"
+    },
+    {
+      "name": "Scissors02Icon",
+      "category": "editor",
+      "fileName": "scissors-02.svg"
+    },
+    {
+      "name": "ScissorsCut01Icon",
+      "category": "editor",
+      "fileName": "scissors-cut-01.svg"
+    },
+    {
+      "name": "ScissorsCut02Icon",
+      "category": "editor",
+      "fileName": "scissors-cut-02.svg"
+    },
+    {
+      "name": "SearchLgIcon",
+      "category": "general",
+      "fileName": "search-lg.svg"
+    },
+    {
+      "name": "SearchMdIcon",
+      "category": "general",
+      "fileName": "search-md.svg"
+    },
+    {
+      "name": "SearchRefractionIcon",
+      "category": "general",
+      "fileName": "search-refraction.svg"
+    },
+    {
+      "name": "SearchSmIcon",
+      "category": "general",
+      "fileName": "search-sm.svg"
+    },
+    {
+      "name": "Send01Icon",
+      "category": "communication",
+      "fileName": "send-01.svg"
+    },
+    {
+      "name": "Send02Icon",
+      "category": "communication",
+      "fileName": "send-02.svg"
+    },
+    {
+      "name": "Send03Icon",
+      "category": "communication",
+      "fileName": "send-03.svg"
+    },
+    {
+      "name": "Server01Icon",
+      "category": "development",
+      "fileName": "server-01.svg"
+    },
+    {
+      "name": "Server02Icon",
+      "category": "development",
+      "fileName": "server-02.svg"
+    },
+    {
+      "name": "Server03Icon",
+      "category": "development",
+      "fileName": "server-03.svg"
+    },
+    {
+      "name": "Server04Icon",
+      "category": "development",
+      "fileName": "server-04.svg"
+    },
+    {
+      "name": "Server05Icon",
+      "category": "development",
+      "fileName": "server-05.svg"
+    },
+    {
+      "name": "Server06Icon",
+      "category": "development",
+      "fileName": "server-06.svg"
+    },
+    {
+      "name": "Settings01Icon",
+      "category": "general",
+      "fileName": "settings-01.svg"
+    },
+    {
+      "name": "Settings02Icon",
+      "category": "general",
+      "fileName": "settings-02.svg"
+    },
+    {
+      "name": "Settings03Icon",
+      "category": "general",
+      "fileName": "settings-03.svg"
+    },
+    {
+      "name": "Settings04Icon",
+      "category": "general",
+      "fileName": "settings-04.svg"
+    },
+    {
+      "name": "Share01Icon",
+      "category": "general",
+      "fileName": "share-01.svg"
+    },
+    {
+      "name": "Share02Icon",
+      "category": "general",
+      "fileName": "share-02.svg"
+    },
+    {
+      "name": "Share03Icon",
+      "category": "general",
+      "fileName": "share-03.svg"
+    },
+    {
+      "name": "Share04Icon",
+      "category": "general",
+      "fileName": "share-04.svg"
+    },
+    {
+      "name": "Share05Icon",
+      "category": "general",
+      "fileName": "share-05.svg"
+    },
+    {
+      "name": "Share06Icon",
+      "category": "general",
+      "fileName": "share-06.svg"
+    },
+    {
+      "name": "Share07Icon",
+      "category": "general",
+      "fileName": "share-07.svg"
+    },
+    {
+      "name": "Shield01Icon",
+      "category": "security",
+      "fileName": "shield-01.svg"
+    },
+    {
+      "name": "Shield02Icon",
+      "category": "security",
+      "fileName": "shield-02.svg"
+    },
+    {
+      "name": "Shield03Icon",
+      "category": "security",
+      "fileName": "shield-03.svg"
+    },
+    {
+      "name": "ShieldDollarIcon",
+      "category": "security",
+      "fileName": "shield-dollar.svg"
+    },
+    {
+      "name": "ShieldOffIcon",
+      "category": "security",
+      "fileName": "shield-off.svg"
+    },
+    {
+      "name": "ShieldPlusIcon",
+      "category": "security",
+      "fileName": "shield-plus.svg"
+    },
+    {
+      "name": "ShieldTickIcon",
+      "category": "security",
+      "fileName": "shield-tick.svg"
+    },
+    {
+      "name": "ShieldZapIcon",
+      "category": "security",
+      "fileName": "shield-zap.svg"
+    },
+    {
+      "name": "ShoppingBag01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "shopping-bag-01.svg"
+    },
+    {
+      "name": "ShoppingBag02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "shopping-bag-02.svg"
+    },
+    {
+      "name": "ShoppingBag03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "shopping-bag-03.svg"
+    },
+    {
+      "name": "ShoppingCart01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "shopping-cart-01.svg"
+    },
+    {
+      "name": "ShoppingCart02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "shopping-cart-02.svg"
+    },
+    {
+      "name": "ShoppingCart03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "shopping-cart-03.svg"
+    },
+    {
+      "name": "Shuffle01Icon",
+      "category": "media-and-devices",
+      "fileName": "shuffle-01.svg"
+    },
+    {
+      "name": "Shuffle02Icon",
+      "category": "media-and-devices",
+      "fileName": "shuffle-02.svg"
+    },
+    {
+      "name": "Signal01Icon",
+      "category": "media-and-devices",
+      "fileName": "signal-01.svg"
+    },
+    {
+      "name": "Signal02Icon",
+      "category": "media-and-devices",
+      "fileName": "signal-02.svg"
+    },
+    {
+      "name": "Signal03Icon",
+      "category": "media-and-devices",
+      "fileName": "signal-03.svg"
+    },
+    {
+      "name": "SimcardIcon",
+      "category": "media-and-devices",
+      "fileName": "simcard.svg"
+    },
+    {
+      "name": "SkewIcon",
+      "category": "editor",
+      "fileName": "skew.svg"
+    },
+    {
+      "name": "SkipBackIcon",
+      "category": "media-and-devices",
+      "fileName": "skip-back.svg"
+    },
+    {
+      "name": "SkipForwardIcon",
+      "category": "media-and-devices",
+      "fileName": "skip-forward.svg"
+    },
+    {
+      "name": "SlashCircle01Icon",
+      "category": "general",
+      "fileName": "slash-circle-01.svg"
+    },
+    {
+      "name": "SlashCircle02Icon",
+      "category": "general",
+      "fileName": "slash-circle-02.svg"
+    },
+    {
+      "name": "SlashDividerIcon",
+      "category": "general",
+      "fileName": "slash-divider.svg"
+    },
+    {
+      "name": "SlashOctagonIcon",
+      "category": "general",
+      "fileName": "slash-octagon.svg"
+    },
+    {
+      "name": "Sliders01Icon",
+      "category": "media-and-devices",
+      "fileName": "sliders-01.svg"
+    },
+    {
+      "name": "Sliders02Icon",
+      "category": "media-and-devices",
+      "fileName": "sliders-02.svg"
+    },
+    {
+      "name": "Sliders03Icon",
+      "category": "media-and-devices",
+      "fileName": "sliders-03.svg"
+    },
+    {
+      "name": "Sliders04Icon",
+      "category": "media-and-devices",
+      "fileName": "sliders-04.svg"
+    },
+    {
+      "name": "Snowflake01Icon",
+      "category": "weather",
+      "fileName": "snowflake-01.svg"
+    },
+    {
+      "name": "Snowflake02Icon",
+      "category": "weather",
+      "fileName": "snowflake-02.svg"
+    },
+    {
+      "name": "SpacingHeight01Icon",
+      "category": "layout",
+      "fileName": "spacing-height-01.svg"
+    },
+    {
+      "name": "SpacingHeight02Icon",
+      "category": "layout",
+      "fileName": "spacing-height-02.svg"
+    },
+    {
+      "name": "SpacingWidth01Icon",
+      "category": "layout",
+      "fileName": "spacing-width-01.svg"
+    },
+    {
+      "name": "SpacingWidth02Icon",
+      "category": "layout",
+      "fileName": "spacing-width-02.svg"
+    },
+    {
+      "name": "Speaker01Icon",
+      "category": "media-and-devices",
+      "fileName": "speaker-01.svg"
+    },
+    {
+      "name": "Speaker02Icon",
+      "category": "media-and-devices",
+      "fileName": "speaker-02.svg"
+    },
+    {
+      "name": "Speaker03Icon",
+      "category": "media-and-devices",
+      "fileName": "speaker-03.svg"
+    },
+    {
+      "name": "Speedometer01Icon",
+      "category": "general",
+      "fileName": "speedometer-01.svg"
+    },
+    {
+      "name": "Speedometer02Icon",
+      "category": "general",
+      "fileName": "speedometer-02.svg"
+    },
+    {
+      "name": "Speedometer03Icon",
+      "category": "general",
+      "fileName": "speedometer-03.svg"
+    },
+    {
+      "name": "Speedometer04Icon",
+      "category": "general",
+      "fileName": "speedometer-04.svg"
+    },
+    {
+      "name": "SquareIcon",
+      "category": "shapes",
+      "fileName": "square.svg"
+    },
+    {
+      "name": "StandIcon",
+      "category": "education",
+      "fileName": "stand.svg"
+    },
+    {
+      "name": "Star01Icon",
+      "category": "shapes",
+      "fileName": "star-01.svg"
+    },
+    {
+      "name": "Star02Icon",
+      "category": "shapes",
+      "fileName": "star-02.svg"
+    },
+    {
+      "name": "Star03Icon",
+      "category": "shapes",
+      "fileName": "star-03.svg"
+    },
+    {
+      "name": "Star04Icon",
+      "category": "shapes",
+      "fileName": "star-04.svg"
+    },
+    {
+      "name": "Star05Icon",
+      "category": "shapes",
+      "fileName": "star-05.svg"
+    },
+    {
+      "name": "Star06Icon",
+      "category": "shapes",
+      "fileName": "star-06.svg"
+    },
+    {
+      "name": "Star07Icon",
+      "category": "shapes",
+      "fileName": "star-07.svg"
+    },
+    {
+      "name": "Stars01Icon",
+      "category": "weather",
+      "fileName": "stars-01.svg"
+    },
+    {
+      "name": "Stars02Icon",
+      "category": "weather",
+      "fileName": "stars-02.svg"
+    },
+    {
+      "name": "Stars03Icon",
+      "category": "weather",
+      "fileName": "stars-03.svg"
+    },
+    {
+      "name": "StickerCircleIcon",
+      "category": "files",
+      "fileName": "sticker-circle.svg"
+    },
+    {
+      "name": "StickerSquareIcon",
+      "category": "files",
+      "fileName": "sticker-square.svg"
+    },
+    {
+      "name": "StopCircleIcon",
+      "category": "media-and-devices",
+      "fileName": "stop-circle.svg"
+    },
+    {
+      "name": "StopIcon",
+      "category": "media-and-devices",
+      "fileName": "stop.svg"
+    },
+    {
+      "name": "StopSquareIcon",
+      "category": "media-and-devices",
+      "fileName": "stop-square.svg"
+    },
+    {
+      "name": "Strikethrough01Icon",
+      "category": "editor",
+      "fileName": "strikethrough-01.svg"
+    },
+    {
+      "name": "Strikethrough02Icon",
+      "category": "editor",
+      "fileName": "strikethrough-02.svg"
+    },
+    {
+      "name": "StrikethroughSquareIcon",
+      "category": "editor",
+      "fileName": "strikethrough-square.svg"
+    },
+    {
+      "name": "SubscriptIcon",
+      "category": "editor",
+      "fileName": "subscript.svg"
+    },
+    {
+      "name": "SunIcon",
+      "category": "weather",
+      "fileName": "sun.svg"
+    },
+    {
+      "name": "SunriseIcon",
+      "category": "weather",
+      "fileName": "sunrise.svg"
+    },
+    {
+      "name": "SunsetIcon",
+      "category": "weather",
+      "fileName": "sunset.svg"
+    },
+    {
+      "name": "SunSetting01Icon",
+      "category": "weather",
+      "fileName": "sun-setting-01.svg"
+    },
+    {
+      "name": "SunSetting02Icon",
+      "category": "weather",
+      "fileName": "sun-setting-02.svg"
+    },
+    {
+      "name": "SunSetting03Icon",
+      "category": "weather",
+      "fileName": "sun-setting-03.svg"
+    },
+    {
+      "name": "SwitchHorizontal01Icon",
+      "category": "arrows",
+      "fileName": "switch-horizontal-01.svg"
+    },
+    {
+      "name": "SwitchHorizontal02Icon",
+      "category": "arrows",
+      "fileName": "switch-horizontal-02.svg"
+    },
+    {
+      "name": "SwitchVertical01Icon",
+      "category": "arrows",
+      "fileName": "switch-vertical-01.svg"
+    },
+    {
+      "name": "SwitchVertical02Icon",
+      "category": "arrows",
+      "fileName": "switch-vertical-02.svg"
+    },
+    {
+      "name": "TableIcon",
+      "category": "layout",
+      "fileName": "table.svg"
+    },
+    {
+      "name": "Tablet01Icon",
+      "category": "media-and-devices",
+      "fileName": "tablet-01.svg"
+    },
+    {
+      "name": "Tablet02Icon",
+      "category": "media-and-devices",
+      "fileName": "tablet-02.svg"
+    },
+    {
+      "name": "Tag01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "tag-01.svg"
+    },
+    {
+      "name": "Tag02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "tag-02.svg"
+    },
+    {
+      "name": "Tag03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "tag-03.svg"
+    },
+    {
+      "name": "Target01Icon",
+      "category": "general",
+      "fileName": "target-01.svg"
+    },
+    {
+      "name": "Target02Icon",
+      "category": "general",
+      "fileName": "target-02.svg"
+    },
+    {
+      "name": "Target03Icon",
+      "category": "general",
+      "fileName": "target-03.svg"
+    },
+    {
+      "name": "Target04Icon",
+      "category": "general",
+      "fileName": "target-04.svg"
+    },
+    {
+      "name": "Target05Icon",
+      "category": "general",
+      "fileName": "target-05.svg"
+    },
+    {
+      "name": "TelescopeIcon",
+      "category": "education",
+      "fileName": "telescope.svg"
+    },
+    {
+      "name": "TerminalBrowserIcon",
+      "category": "development",
+      "fileName": "terminal-browser.svg"
+    },
+    {
+      "name": "TerminalCircleIcon",
+      "category": "development",
+      "fileName": "terminal-circle.svg"
+    },
+    {
+      "name": "TerminalIcon",
+      "category": "development",
+      "fileName": "terminal.svg"
+    },
+    {
+      "name": "TerminalSquareIcon",
+      "category": "development",
+      "fileName": "terminal-square.svg"
+    },
+    {
+      "name": "TextInputIcon",
+      "category": "editor",
+      "fileName": "text-input.svg"
+    },
+    {
+      "name": "Thermometer01Icon",
+      "category": "weather",
+      "fileName": "thermometer-01.svg"
+    },
+    {
+      "name": "Thermometer02Icon",
+      "category": "weather",
+      "fileName": "thermometer-02.svg"
+    },
+    {
+      "name": "Thermometer03Icon",
+      "category": "weather",
+      "fileName": "thermometer-03.svg"
+    },
+    {
+      "name": "ThermometerColdIcon",
+      "category": "weather",
+      "fileName": "thermometer-cold.svg"
+    },
+    {
+      "name": "ThermometerWarmIcon",
+      "category": "weather",
+      "fileName": "thermometer-warm.svg"
+    },
+    {
+      "name": "ThumbsDownIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "thumbs-down.svg"
+    },
+    {
+      "name": "ThumbsUpIcon",
+      "category": "alerts-and-feedback",
+      "fileName": "thumbs-up.svg"
+    },
+    {
+      "name": "Ticket01Icon",
+      "category": "maps-and-travel",
+      "fileName": "ticket-01.svg"
+    },
+    {
+      "name": "Ticket02Icon",
+      "category": "maps-and-travel",
+      "fileName": "ticket-02.svg"
+    },
+    {
+      "name": "Toggle01LeftIcon",
+      "category": "general",
+      "fileName": "toggle-01-left.svg"
+    },
+    {
+      "name": "Toggle01RightIcon",
+      "category": "general",
+      "fileName": "toggle-01-right.svg"
+    },
+    {
+      "name": "Toggle02LeftIcon",
+      "category": "general",
+      "fileName": "toggle-02-left.svg"
+    },
+    {
+      "name": "Toggle02RightIcon",
+      "category": "general",
+      "fileName": "toggle-02-right.svg"
+    },
+    {
+      "name": "Toggle03LeftIcon",
+      "category": "general",
+      "fileName": "toggle-03-left.svg"
+    },
+    {
+      "name": "Toggle03RightIcon",
+      "category": "general",
+      "fileName": "toggle-03-right.svg"
+    },
+    {
+      "name": "Tool01Icon",
+      "category": "general",
+      "fileName": "tool-01.svg"
+    },
+    {
+      "name": "Tool02Icon",
+      "category": "general",
+      "fileName": "tool-02.svg"
+    },
+    {
+      "name": "TrainIcon",
+      "category": "maps-and-travel",
+      "fileName": "train.svg"
+    },
+    {
+      "name": "TramIcon",
+      "category": "maps-and-travel",
+      "fileName": "tram.svg"
+    },
+    {
+      "name": "TransformIcon",
+      "category": "editor",
+      "fileName": "transform.svg"
+    },
+    {
+      "name": "Translate01Icon",
+      "category": "general",
+      "fileName": "translate-01.svg"
+    },
+    {
+      "name": "Translate02Icon",
+      "category": "general",
+      "fileName": "translate-02.svg"
+    },
+    {
+      "name": "Trash01Icon",
+      "category": "general",
+      "fileName": "trash-01.svg"
+    },
+    {
+      "name": "Trash02Icon",
+      "category": "general",
+      "fileName": "trash-02.svg"
+    },
+    {
+      "name": "Trash03Icon",
+      "category": "general",
+      "fileName": "trash-03.svg"
+    },
+    {
+      "name": "Trash04Icon",
+      "category": "general",
+      "fileName": "trash-04.svg"
+    },
+    {
+      "name": "TrendDown01Icon",
+      "category": "charts",
+      "fileName": "trend-down-01.svg"
+    },
+    {
+      "name": "TrendDown02Icon",
+      "category": "charts",
+      "fileName": "trend-down-02.svg"
+    },
+    {
+      "name": "TrendUp01Icon",
+      "category": "charts",
+      "fileName": "trend-up-01.svg"
+    },
+    {
+      "name": "TrendUp02Icon",
+      "category": "charts",
+      "fileName": "trend-up-02.svg"
+    },
+    {
+      "name": "TriangleIcon",
+      "category": "shapes",
+      "fileName": "triangle.svg"
+    },
+    {
+      "name": "Trophy01Icon",
+      "category": "education",
+      "fileName": "trophy-01.svg"
+    },
+    {
+      "name": "Trophy02Icon",
+      "category": "education",
+      "fileName": "trophy-02.svg"
+    },
+    {
+      "name": "Truck01Icon",
+      "category": "maps-and-travel",
+      "fileName": "truck-01.svg"
+    },
+    {
+      "name": "Truck02Icon",
+      "category": "maps-and-travel",
+      "fileName": "truck-02.svg"
+    },
+    {
+      "name": "Tv01Icon",
+      "category": "media-and-devices",
+      "fileName": "tv-01.svg"
+    },
+    {
+      "name": "Tv02Icon",
+      "category": "media-and-devices",
+      "fileName": "tv-02.svg"
+    },
+    {
+      "name": "Tv03Icon",
+      "category": "media-and-devices",
+      "fileName": "tv-03.svg"
+    },
+    {
+      "name": "Type01Icon",
+      "category": "editor",
+      "fileName": "type-01.svg"
+    },
+    {
+      "name": "Type02Icon",
+      "category": "editor",
+      "fileName": "type-02.svg"
+    },
+    {
+      "name": "TypeSquareIcon",
+      "category": "editor",
+      "fileName": "type-square.svg"
+    },
+    {
+      "name": "TypeStrikethrough01Icon",
+      "category": "editor",
+      "fileName": "type-strikethrough-01.svg"
+    },
+    {
+      "name": "TypeStrikethrough02Icon",
+      "category": "editor",
+      "fileName": "type-strikethrough-02.svg"
+    },
+    {
+      "name": "Umbrella01Icon",
+      "category": "weather",
+      "fileName": "umbrella-01.svg"
+    },
+    {
+      "name": "Umbrella02Icon",
+      "category": "weather",
+      "fileName": "umbrella-02.svg"
+    },
+    {
+      "name": "Umbrella03Icon",
+      "category": "weather",
+      "fileName": "umbrella-03.svg"
+    },
+    {
+      "name": "Underline01Icon",
+      "category": "editor",
+      "fileName": "underline-01.svg"
+    },
+    {
+      "name": "Underline02Icon",
+      "category": "editor",
+      "fileName": "underline-02.svg"
+    },
+    {
+      "name": "UnderlineSquareIcon",
+      "category": "editor",
+      "fileName": "underline-square.svg"
+    },
+    {
+      "name": "Upload01Icon",
+      "category": "general",
+      "fileName": "upload-01.svg"
+    },
+    {
+      "name": "Upload02Icon",
+      "category": "general",
+      "fileName": "upload-02.svg"
+    },
+    {
+      "name": "Upload03Icon",
+      "category": "general",
+      "fileName": "upload-03.svg"
+    },
+    {
+      "name": "Upload04Icon",
+      "category": "general",
+      "fileName": "upload-04.svg"
+    },
+    {
+      "name": "UploadCloud01Icon",
+      "category": "general",
+      "fileName": "upload-cloud-01.svg"
+    },
+    {
+      "name": "UploadCloud02Icon",
+      "category": "general",
+      "fileName": "upload-cloud-02.svg"
+    },
+    {
+      "name": "UsbFlashDriveIcon",
+      "category": "media-and-devices",
+      "fileName": "usb-flash-drive.svg"
+    },
+    {
+      "name": "User01Icon",
+      "category": "users",
+      "fileName": "user-01.svg"
+    },
+    {
+      "name": "User02Icon",
+      "category": "users",
+      "fileName": "user-02.svg"
+    },
+    {
+      "name": "User03Icon",
+      "category": "users",
+      "fileName": "user-03.svg"
+    },
+    {
+      "name": "UserCheck01Icon",
+      "category": "users",
+      "fileName": "user-check-01.svg"
+    },
+    {
+      "name": "UserCheck02Icon",
+      "category": "users",
+      "fileName": "user-check-02.svg"
+    },
+    {
+      "name": "UserCircleIcon",
+      "category": "users",
+      "fileName": "user-circle.svg"
+    },
+    {
+      "name": "UserDown01Icon",
+      "category": "users",
+      "fileName": "user-down-01.svg"
+    },
+    {
+      "name": "UserDown02Icon",
+      "category": "users",
+      "fileName": "user-down-02.svg"
+    },
+    {
+      "name": "UserEditIcon",
+      "category": "users",
+      "fileName": "user-edit.svg"
+    },
+    {
+      "name": "UserLeft01Icon",
+      "category": "users",
+      "fileName": "user-left-01.svg"
+    },
+    {
+      "name": "UserLeft02Icon",
+      "category": "users",
+      "fileName": "user-left-02.svg"
+    },
+    {
+      "name": "UserMinus01Icon",
+      "category": "users",
+      "fileName": "user-minus-01.svg"
+    },
+    {
+      "name": "UserMinus02Icon",
+      "category": "users",
+      "fileName": "user-minus-02.svg"
+    },
+    {
+      "name": "UserPlus01Icon",
+      "category": "users",
+      "fileName": "user-plus-01.svg"
+    },
+    {
+      "name": "UserPlus02Icon",
+      "category": "users",
+      "fileName": "user-plus-02.svg"
+    },
+    {
+      "name": "UserRight01Icon",
+      "category": "users",
+      "fileName": "user-right-01.svg"
+    },
+    {
+      "name": "UserRight02Icon",
+      "category": "users",
+      "fileName": "user-right-02.svg"
+    },
+    {
+      "name": "Users01Icon",
+      "category": "users",
+      "fileName": "users-01.svg"
+    },
+    {
+      "name": "Users02Icon",
+      "category": "users",
+      "fileName": "users-02.svg"
+    },
+    {
+      "name": "Users03Icon",
+      "category": "users",
+      "fileName": "users-03.svg"
+    },
+    {
+      "name": "UsersCheckIcon",
+      "category": "users",
+      "fileName": "users-check.svg"
+    },
+    {
+      "name": "UsersDownIcon",
+      "category": "users",
+      "fileName": "users-down.svg"
+    },
+    {
+      "name": "UsersEditIcon",
+      "category": "users",
+      "fileName": "users-edit.svg"
+    },
+    {
+      "name": "UsersLeftIcon",
+      "category": "users",
+      "fileName": "users-left.svg"
+    },
+    {
+      "name": "UsersMinusIcon",
+      "category": "users",
+      "fileName": "users-minus.svg"
+    },
+    {
+      "name": "UsersPlusIcon",
+      "category": "users",
+      "fileName": "users-plus.svg"
+    },
+    {
+      "name": "UserSquareIcon",
+      "category": "users",
+      "fileName": "user-square.svg"
+    },
+    {
+      "name": "UsersRightIcon",
+      "category": "users",
+      "fileName": "users-right.svg"
+    },
+    {
+      "name": "UsersUpIcon",
+      "category": "users",
+      "fileName": "users-up.svg"
+    },
+    {
+      "name": "UsersXIcon",
+      "category": "users",
+      "fileName": "users-x.svg"
+    },
+    {
+      "name": "UserUp01Icon",
+      "category": "users",
+      "fileName": "user-up-01.svg"
+    },
+    {
+      "name": "UserUp02Icon",
+      "category": "users",
+      "fileName": "user-up-02.svg"
+    },
+    {
+      "name": "UserX01Icon",
+      "category": "users",
+      "fileName": "user-x-01.svg"
+    },
+    {
+      "name": "UserX02Icon",
+      "category": "users",
+      "fileName": "user-x-02.svg"
+    },
+    {
+      "name": "VariableIcon",
+      "category": "development",
+      "fileName": "variable.svg"
+    },
+    {
+      "name": "VideoRecorderIcon",
+      "category": "media-and-devices",
+      "fileName": "video-recorder.svg"
+    },
+    {
+      "name": "VideoRecorderOffIcon",
+      "category": "media-and-devices",
+      "fileName": "video-recorder-off.svg"
+    },
+    {
+      "name": "VirusIcon",
+      "category": "general",
+      "fileName": "virus.svg"
+    },
+    {
+      "name": "VoicemailIcon",
+      "category": "media-and-devices",
+      "fileName": "voicemail.svg"
+    },
+    {
+      "name": "VolumeMaxIcon",
+      "category": "media-and-devices",
+      "fileName": "volume-max.svg"
+    },
+    {
+      "name": "VolumeMinIcon",
+      "category": "media-and-devices",
+      "fileName": "volume-min.svg"
+    },
+    {
+      "name": "VolumeMinusIcon",
+      "category": "media-and-devices",
+      "fileName": "volume-minus.svg"
+    },
+    {
+      "name": "VolumePlusIcon",
+      "category": "media-and-devices",
+      "fileName": "volume-plus.svg"
+    },
+    {
+      "name": "VolumeXIcon",
+      "category": "media-and-devices",
+      "fileName": "volume-x.svg"
+    },
+    {
+      "name": "Wallet01Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "wallet-01.svg"
+    },
+    {
+      "name": "Wallet02Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "wallet-02.svg"
+    },
+    {
+      "name": "Wallet03Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "wallet-03.svg"
+    },
+    {
+      "name": "Wallet04Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "wallet-04.svg"
+    },
+    {
+      "name": "Wallet05Icon",
+      "category": "finance-and-ecommerce",
+      "fileName": "wallet-05.svg"
+    },
+    {
+      "name": "WatchCircleIcon",
+      "category": "time",
+      "fileName": "watch-circle.svg"
+    },
+    {
+      "name": "WatchSquareIcon",
+      "category": "time",
+      "fileName": "watch-square.svg"
+    },
+    {
+      "name": "WavesIcon",
+      "category": "weather",
+      "fileName": "waves.svg"
+    },
+    {
+      "name": "Webcam01Icon",
+      "category": "media-and-devices",
+      "fileName": "webcam-01.svg"
+    },
+    {
+      "name": "Webcam02Icon",
+      "category": "media-and-devices",
+      "fileName": "webcam-02.svg"
+    },
+    {
+      "name": "WifiIcon",
+      "category": "media-and-devices",
+      "fileName": "wifi.svg"
+    },
+    {
+      "name": "WifiOffIcon",
+      "category": "media-and-devices",
+      "fileName": "wifi-off.svg"
+    },
+    {
+      "name": "Wind01Icon",
+      "category": "weather",
+      "fileName": "wind-01.svg"
+    },
+    {
+      "name": "Wind02Icon",
+      "category": "weather",
+      "fileName": "wind-02.svg"
+    },
+    {
+      "name": "Wind03Icon",
+      "category": "weather",
+      "fileName": "wind-03.svg"
+    },
+    {
+      "name": "XCircleIcon",
+      "category": "general",
+      "fileName": "x-circle.svg"
+    },
+    {
+      "name": "XCloseIcon",
+      "category": "general",
+      "fileName": "x-close.svg"
+    },
+    {
+      "name": "XSquareIcon",
+      "category": "general",
+      "fileName": "x-square.svg"
+    },
+    {
+      "name": "YoutubeIcon",
+      "category": "media-and-devices",
+      "fileName": "youtube.svg"
+    },
+    {
+      "name": "ZapCircleIcon",
+      "category": "general",
+      "fileName": "zap-circle.svg"
+    },
+    {
+      "name": "ZapFastIcon",
+      "category": "general",
+      "fileName": "zap-fast.svg"
+    },
+    {
+      "name": "ZapIcon",
+      "category": "general",
+      "fileName": "zap.svg"
+    },
+    {
+      "name": "ZapOffIcon",
+      "category": "general",
+      "fileName": "zap-off.svg"
+    },
+    {
+      "name": "ZapSquareIcon",
+      "category": "general",
+      "fileName": "zap-square.svg"
+    },
+    {
+      "name": "ZoomInIcon",
+      "category": "editor",
+      "fileName": "zoom-in.svg"
+    },
+    {
+      "name": "ZoomOutIcon",
+      "category": "editor",
+      "fileName": "zoom-out.svg"
+    }
+  ]
+}
