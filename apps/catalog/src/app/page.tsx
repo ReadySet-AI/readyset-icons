@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { ComponentType } from "react";
 import * as Icons from "@readyset-ai/icons";
 import iconMetadata from "../generated/icons.json";
@@ -52,6 +52,29 @@ export default function CatalogPage() {
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [selectedIcon, setSelectedIcon] = useState<IconEntry | null>(null);
   const [copied, setCopied] = useState("");
+
+  const searchInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      const isShortcut = (event.ctrlKey || event.metaKey) && event.key === "k";
+
+      if (isShortcut) {
+        event.preventDefault();
+        searchInputRef.current?.focus();
+      }
+
+      if (event.key === "Escape") {
+        searchInputRef.current?.blur();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, []);
 
   const activeCategory = categoryById.get(selectedCategory);
 
@@ -235,6 +258,7 @@ export default function CatalogPage() {
               </svg>
 
               <input
+                ref={searchInputRef}
                 type="search"
                 placeholder={
                   selectedCategory === "all"
