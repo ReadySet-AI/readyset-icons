@@ -26,3 +26,5 @@ coverage/
 # Operating system
 .DS_Store
 Thumbs.db
+readyset-catalog-source.txt
+readyset-project-report.txt
