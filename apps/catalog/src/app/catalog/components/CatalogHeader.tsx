@@ -1,9 +1,9 @@
 export function CatalogHeader() {
   return (
-    <header className="sticky top-0 z-30 border-b border-zinc-200 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-30 border-b border-border bg-surface/95 backdrop-blur">
       <div className="mx-auto flex max-w-[1600px] items-center justify-between gap-4 px-5 py-4 sm:px-8">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent text-accent-foreground">
             <svg
               width="22"
               height="22"
@@ -22,15 +22,18 @@ export function CatalogHeader() {
           </div>
 
           <div>
-            <h1 className="text-lg font-bold tracking-tight">
+            <h1 className="text-lg font-bold tracking-tight text-primary">
               ReadySet.AI Icons
             </h1>
-            <p className="text-xs text-zinc-500">Icon library and explorer</p>
+
+            <p className="text-xs text-muted-foreground">
+              Icon library and explorer
+            </p>
           </div>
         </div>
 
-        <div className="hidden items-center gap-2 rounded-full border border-zinc-200 px-3 py-1.5 text-xs text-zinc-500 sm:flex">
-          <span className="h-2 w-2 rounded-full bg-emerald-500" />
+        <div className="hidden items-center gap-2 rounded-full border border-border px-3 py-1.5 text-xs text-muted-foreground sm:flex">
+          <span className="h-2 w-2 rounded-full bg-success" />
           Icon library
         </div>
       </div>

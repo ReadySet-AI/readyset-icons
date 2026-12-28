@@ -18,7 +18,7 @@ export default function CatalogPage() {
   const { copied, copyToClipboard } = useClipboard();
 
   return (
-    <main className="min-h-screen bg-[#f8f9fc] text-[#18181b]">
+    <main className="min-h-screen bg-background text-foreground">
       <CatalogHeader />
 
       <div className="mx-auto max-w-[1600px] px-5 py-8 sm:px-8">

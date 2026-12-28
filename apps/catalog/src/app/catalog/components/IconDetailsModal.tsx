@@ -26,7 +26,7 @@ export function IconDetailsModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-primary/40 p-4 backdrop-blur-sm"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) {
           onClose();
@@ -37,32 +37,36 @@ export function IconDetailsModal({
         role="dialog"
         aria-modal="true"
         aria-labelledby="icon-modal-title"
-        className="w-full max-w-md rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xl"
+        className="w-full max-w-md rounded-2xl border border-border bg-surface p-6 shadow-2xl"
       >
         <div className="mb-6 flex items-center justify-between">
-          <h3 id="icon-modal-title" className="text-lg font-bold">
+          <h3 id="icon-modal-title" className="text-lg font-bold text-primary">
             Icon details
           </h3>
 
           <button
             onClick={onClose}
             aria-label="Close details"
-            className="rounded-lg p-2 text-zinc-400 hover:bg-zinc-100 hover:text-zinc-700"
+            className="rounded-lg p-2 text-muted-foreground hover:bg-muted hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-ring"
           >
             ✕
           </button>
         </div>
 
-        <div className="mb-6 flex h-40 items-center justify-center rounded-xl bg-zinc-50">
+        {/* Icon preview */}
+        <div className="mb-6 flex h-40 items-center justify-center rounded-xl bg-muted">
           <Icon size={size} color={color} />
         </div>
 
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">
+        {/* Component name */}
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           Component name
         </p>
 
-        <div className="mb-5 flex items-center justify-between gap-2 rounded-lg bg-zinc-50 p-3">
-          <code className="truncate text-sm font-medium">{snippets.name}</code>
+        <div className="mb-5 flex items-center justify-between gap-2 rounded-lg bg-muted p-3">
+          <code className="truncate text-sm font-medium text-primary">
+            {snippets.name}
+          </code>
 
           <CopyButton
             copied={copied === "name"}
@@ -70,20 +74,26 @@ export function IconDetailsModal({
           />
         </div>
 
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">
+        {/* Category */}
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           Category
         </p>
 
-        <div className="mb-5 rounded-lg bg-zinc-50 p-3">
-          <span className="text-sm font-medium">{categoryLabel}</span>
+        <div className="mb-5 rounded-lg bg-muted p-3">
+          <span className="text-sm font-medium text-primary">
+            {categoryLabel}
+          </span>
         </div>
 
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">
+        {/* Import */}
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           Import
         </p>
 
-        <div className="mb-5 flex items-start justify-between gap-2 rounded-lg bg-zinc-50 p-3">
-          <code className="break-all text-xs leading-5">{snippets.import}</code>
+        <div className="mb-5 flex items-start justify-between gap-2 rounded-lg bg-muted p-3">
+          <code className="break-all text-xs leading-5 text-foreground">
+            {snippets.import}
+          </code>
 
           <CopyButton
             copied={copied === "import"}
@@ -91,12 +101,15 @@ export function IconDetailsModal({
           />
         </div>
 
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">
+        {/* JSX */}
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           JSX
         </p>
 
-        <div className="flex items-start justify-between gap-2 rounded-lg bg-zinc-50 p-3">
-          <code className="break-all text-xs leading-5">{snippets.jsx}</code>
+        <div className="flex items-start justify-between gap-2 rounded-lg bg-muted p-3">
+          <code className="break-all text-xs leading-5 text-foreground">
+            {snippets.jsx}
+          </code>
 
           <CopyButton
             copied={copied === "jsx"}

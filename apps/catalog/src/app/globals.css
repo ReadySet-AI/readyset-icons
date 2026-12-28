@@ -1,20 +1,123 @@
-
 @import "tailwindcss";
 
+/* ========================================
+   FIGMA DESIGN TOKENS — LIGHT
+======================================== */
+
 :root {
-  --background: #f8f9fc;
-  --foreground: #18181b;
-  --primary: #6366f1;
-  --border: #e4e4e7;
+  /* Base */
+  --balsa-background: #F5F6F8;
+  --balsa-foreground: #0E0F11;
+  --balsa-surface: #FAFAFC;
+  --balsa-muted: #EEEFF1;
+  --balsa-white: #FFFFFF;
+
+  /* Brand */
+  --balsa-primary: #0E0F11;
+  --balsa-secondary: #6B7280;
+  --balsa-accent: #FF6B00;
+
+  /* Status */
+  --status-success: #22C55E;
+  --status-warning: #F59E0B;
+  --status-destructive: #EF4444;
+  --status-info: #3B82F6;
+
+  /* Derived */
+  --derived-muted-foreground: #5F656D;
+  --derived-disabled: #BCC0C7;
+  --derived-border-strong: #BCC0C7;
+
+  --derived-success-soft: #D8F5E3;
+  --derived-warning-soft: #FDEED4;
+  --derived-destructive-soft: #FCDEDE;
+  --derived-info-soft: #DDE9FD;
+  --derived-destructive-strong: #A73030;
+  --derived-accent-soft: #FFE5D2;
+
+  /* Semantic aliases */
+  --background: var(--balsa-background);
+  --foreground: var(--balsa-foreground);
+  --primary: var(--balsa-primary);
+  --border: var(--balsa-muted);
+  --primary-foreground: var(--balsa-white);
+  --accent-foreground: var(--balsa-foreground);
+  --focus-ring: var(--balsa-primary);
 }
 
+/* ========================================
+   FIGMA DESIGN TOKENS — DARK
+======================================== */
+
+:root[data-theme="dark"] {
+  /* Brand */
+  --balsa-secondary: #9AA0A8;
+  --balsa-accent: #FF5A1F;
+
+  /* Status */
+  --status-success: #00D20E;
+  --status-warning: #EF850E;
+  --status-destructive: #E31414;
+  --status-info: #1D4ED8;
+
+  /* Derived */
+  --derived-success-soft: #DFE7E7;
+  --derived-warning-soft: #ECE4E2;
+  --derived-destructive-soft: #F2DEE4;
+  --derived-info-soft: #DFE4FA;
+  --derived-destructive-strong: #9D1818;
+  --derived-accent-soft: #FFE2D8;
+}
+
+/* ========================================
+   TAILWIND CSS 4 — THEME
+======================================== */
+
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary: var(--primary);
+  /* Base */
+  --color-background: var(--balsa-background);
+  --color-foreground: var(--balsa-foreground);
+  --color-surface: var(--balsa-surface);
+  --color-muted: var(--balsa-muted);
+  --color-base-white: var(--balsa-white);
+
+  /* Brand */
+  --color-primary: var(--balsa-primary);
+  --color-secondary: var(--balsa-secondary);
+  --color-accent: var(--balsa-accent);
+
+  /* Status */
+  --color-success: var(--status-success);
+  --color-warning: var(--status-warning);
+  --color-destructive: var(--status-destructive);
+  --color-info: var(--status-info);
+
+  /* Derived */
+  --color-muted-foreground: var(--derived-muted-foreground);
+  --color-disabled: var(--derived-disabled);
+  --color-border-strong: var(--derived-border-strong);
+
+  --color-success-soft: var(--derived-success-soft);
+  --color-warning-soft: var(--derived-warning-soft);
+  --color-destructive-soft: var(--derived-destructive-soft);
+  --color-info-soft: var(--derived-info-soft);
+  --color-destructive-strong: var(--derived-destructive-strong);
+  --color-accent-soft: var(--derived-accent-soft);
+
+  /* Semantic */
+  --color-border: var(--border);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-focus-ring: var(--focus-ring);
+
+  /* Typography */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
 
 * {
   box-sizing: border-box;
@@ -46,13 +149,22 @@ button:disabled {
   cursor: not-allowed;
 }
 
+/* ========================================
+   TEXT SELECTION
+======================================== */
+
 ::selection {
-  background: #e0e7ff;
-  color: #3730a3;
+  background: var(--derived-accent-soft);
+  color: var(--balsa-foreground);
 }
+
+/* ========================================
+   SCROLLBAR
+======================================== */
 
 ::-webkit-scrollbar {
   width: 8px;
+  height: 8px;
 }
 
 ::-webkit-scrollbar-track {
@@ -60,10 +172,10 @@ button:disabled {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #d4d4d8;
+  background: var(--derived-disabled);
   border-radius: 8px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #a1a1aa;
+  background: var(--derived-muted-foreground);
 }

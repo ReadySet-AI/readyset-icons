@@ -19,13 +19,14 @@ export function CatalogCategories({
     <section className="mb-6">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 className="font-semibold">Categories</h3>
-          <p className="mt-1 text-xs text-zinc-500">
+          <h3 className="font-semibold text-primary">Categories</h3>
+
+          <p className="mt-1 text-xs text-muted-foreground">
             Browse icons by category
           </p>
         </div>
 
-        <span className="text-xs text-zinc-400">
+        <span className="text-xs text-muted-foreground">
           {categories.length} categories
         </span>
       </div>
