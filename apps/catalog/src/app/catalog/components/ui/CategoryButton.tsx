@@ -16,16 +16,19 @@ export function CategoryButton({
       type="button"
       onClick={onClick}
       aria-pressed={active}
-      className={`flex shrink-0 items-center gap-2 rounded-xl border px-4 py-3 text-sm transition ${
+      className={`flex shrink-0 items-center gap-2 rounded-xl border px-4 py-3 text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-ring ${
         active
-          ? "border-indigo-600 bg-indigo-600 font-semibold text-white shadow-sm"
-          : "border-zinc-200 bg-white text-zinc-600 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700"
+          ? "border-primary bg-primary font-semibold text-primary-foreground shadow-sm"
+          : "border-border bg-surface text-muted-foreground hover:border-accent hover:bg-accent-soft hover:text-primary"
       }`}
     >
       <span>{label}</span>
+
       <span
         className={`rounded-md px-1.5 py-0.5 text-[10px] font-semibold ${
-          active ? "bg-white/20 text-white" : "bg-zinc-100 text-zinc-500"
+          active
+            ? "bg-base-white/20 text-primary-foreground"
+            : "bg-muted text-muted-foreground"
         }`}
       >
         {count}

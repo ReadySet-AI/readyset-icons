@@ -21,7 +21,7 @@ export function CatalogPagination({
       <button
         onClick={() => onPageChange(currentPage - 1)}
         disabled={currentPage === 1}
-        className="rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm transition hover:bg-zinc-50 disabled:cursor-not-allowed disabled:opacity-40"
+        className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition hover:border-accent hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-ring disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-border disabled:hover:bg-surface"
       >
         Previous
       </button>
@@ -29,16 +29,16 @@ export function CatalogPagination({
       {visiblePages.map((page, index, pages) => (
         <span key={page} className="contents">
           {index > 0 && pages[index - 1] !== page - 1 && (
-            <span className="px-1 text-zinc-400">...</span>
+            <span className="px-1 text-muted-foreground">...</span>
           )}
 
           <button
             onClick={() => onPageChange(page)}
             aria-current={currentPage === page ? "page" : undefined}
-            className={`h-9 min-w-9 rounded-lg px-3 text-sm transition ${
+            className={`h-9 min-w-9 rounded-lg px-3 text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-ring ${
               currentPage === page
-                ? "bg-indigo-600 font-semibold text-white"
-                : "border border-zinc-200 bg-white hover:bg-zinc-50"
+                ? "bg-primary font-semibold text-primary-foreground"
+                : "border border-border bg-surface text-foreground hover:border-accent hover:bg-accent-soft"
             }`}
           >
             {page}
@@ -49,7 +49,7 @@ export function CatalogPagination({
       <button
         onClick={() => onPageChange(currentPage + 1)}
         disabled={currentPage === totalPages}
-        className="rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm transition hover:bg-zinc-50 disabled:cursor-not-allowed disabled:opacity-40"
+        className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition hover:border-accent hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-ring disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-border disabled:hover:bg-surface"
       >
         Next
       </button>

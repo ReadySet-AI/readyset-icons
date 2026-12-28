@@ -27,12 +27,12 @@ export function CatalogToolbar({
   onColorChange,
 }: CatalogToolbarProps) {
   return (
-    <section className="mb-6 rounded-2xl border border-zinc-200 bg-white p-4 shadow-sm">
+    <section className="mb-6 rounded-2xl border border-border bg-surface p-4 shadow-sm">
       <div className="flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
         {/* Search */}
         <div className="relative w-full xl:max-w-md">
           <svg
-            className="absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400"
+            className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground"
             width="18"
             height="18"
             viewBox="0 0 24 24"
@@ -50,14 +50,14 @@ export function CatalogToolbar({
             placeholder={searchPlaceholder}
             value={query}
             onChange={(event) => onSearch(event.target.value)}
-            className="w-full rounded-xl border border-zinc-200 bg-zinc-50 py-3 pl-10 pr-10 text-sm outline-none transition focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-100"
+            className="w-full rounded-xl border border-border-strong bg-muted py-3 pl-10 pr-10 text-sm text-foreground outline-none transition placeholder:text-muted-foreground focus:border-primary focus:bg-surface focus:ring-2 focus:ring-focus-ring/20"
           />
 
           {query && (
             <button
               onClick={() => onSearch("")}
               aria-label="Clear search"
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-zinc-700"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-ring"
             >
               ✕
             </button>
@@ -69,7 +69,7 @@ export function CatalogToolbar({
           <select
             value={sortOrder}
             onChange={(event) => onSortChange(event.target.value as SortOrder)}
-            className="rounded-xl border border-zinc-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-indigo-500"
+            className="rounded-xl border border-border-strong bg-surface px-3 py-2.5 text-sm text-foreground outline-none focus:border-primary"
             aria-label="Sort icons"
           >
             <option value="asc">Name: A–Z</option>
@@ -77,8 +77,8 @@ export function CatalogToolbar({
           </select>
 
           {/* Size */}
-          <div className="flex items-center gap-3 rounded-xl border border-zinc-200 px-3 py-2">
-            <span className="whitespace-nowrap text-xs text-zinc-500">
+          <div className="flex items-center gap-3 rounded-xl border border-border px-3 py-2">
+            <span className="whitespace-nowrap text-xs text-muted-foreground">
               Size: {size}px
             </span>
 
@@ -88,14 +88,15 @@ export function CatalogToolbar({
               max={48}
               value={size}
               onChange={(event) => onSizeChange(Number(event.target.value))}
-              className="w-20 accent-indigo-600"
+              className="w-20 accent-accent"
               aria-label="Icon size"
             />
           </div>
 
           {/* Color */}
-          <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-zinc-200 px-3 py-2">
-            <span className="text-xs text-zinc-500">Color</span>
+          <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-border px-3 py-2">
+            <span className="text-xs text-muted-foreground">Color</span>
+
             <input
               type="color"
               value={color}
